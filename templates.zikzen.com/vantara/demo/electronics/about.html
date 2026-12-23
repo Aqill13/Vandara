@@ -1,0 +1,708 @@
+<!DOCTYPE html>
+<html lang="az">
+
+<!-- Mirrored from templates.zikzen.com/vantara/demo/electronics/about.html by HTTrack Website Copier/3.x [XR&CO'2014], Wed, 23 Dec 2026 07:50:08 GMT -->
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About us | Vantara Electronics</title>
+  <meta name="description" content="Our story: from a small repair shop in 2012 to 48 stores and 1,200 tech experts.">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com/">
+  <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap">
+
+  <!-- Vendor CSS -->
+  <link rel="stylesheet" href="../../../../cdn.jsdelivr.net/npm/bootstrap%405.3.9/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="../../../../cdn.jsdelivr.net/npm/bootstrap-icons%401.13.1/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="../../../../cdn.jsdelivr.net/npm/swiper%4014.4.0/swiper-bundle.min.css">
+  <link rel="stylesheet" href="../../../../cdn.jsdelivr.net/npm/glightbox%403.3.1/dist/css/glightbox.min.css">
+
+  <!-- Template CSS -->
+  <link rel="stylesheet" href="assets/css/core.css">
+  <link rel="stylesheet" href="assets/css/electronics.css">
+  <link rel="stylesheet" href="assets/css/assistant.css">
+</head>
+<body class="demo-electronics" data-store="tech" data-image-height="800">
+  <a class="skip-link visually-hidden-focusable" href="#main">Skip to main content</a>
+
+  <!-- Preloader -->
+  <div class="preloader" aria-hidden="true">
+    <div class="preloader-spinner"></div>
+  </div>
+
+  <!-- ===== Top bar ===== -->
+  <div class="top-bar">
+    <div class="container">
+      <div class="top-bar-inner">
+        <p class="top-bar-text"><i class="bi bi-truck" aria-hidden="true"></i> Free delivery over $99 <span class="sep d-none d-md-inline" aria-hidden="true">&middot;</span> <span class="d-none d-md-inline">2-year warranty on everything</span></p>
+        <div class="top-bar-tools">
+          <a class="d-none d-lg-inline-flex" href="track-order.html"><i class="bi bi-box-seam" aria-hidden="true"></i> Track order</a>
+          <a class="d-none d-lg-inline-flex" href="contact.html"><i class="bi bi-geo-alt" aria-hidden="true"></i> Find a store</a>
+          <a class="d-none d-sm-inline-flex" href="faq.html"><i class="bi bi-question-circle" aria-hidden="true"></i> Help</a>
+          <div class="dropdown d-none d-lg-block">
+            <button class="tool-toggle dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Currency: USD">USD</button>
+            <ul class="dropdown-menu dropdown-menu-end">
+              <li><button class="dropdown-item active" type="button" aria-current="true">USD $</button></li>
+              <li><button class="dropdown-item" type="button">EUR &euro;</button></li>
+              <li><button class="dropdown-item" type="button">GBP &pound;</button></li>
+            </ul>
+          </div>
+          
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== Header ===== -->
+  <header class="shop-header" id="siteHeader">
+    <div class="container">
+      <div class="shop-header-inner">
+        <button class="icon-btn d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu" aria-controls="mobileMenu" aria-label="Open menu"><i class="bi bi-list" aria-hidden="true"></i></button>
+        <a class="logo" href="index.html" aria-label="Vantara home"><img src="assets/images/logo.svg" alt="Vantara" width="160" height="40"></a>
+
+        <form class="header-search" action="shop.html" method="get" role="search" data-search-dropdown>
+          <label class="visually-hidden" for="searchCategory">Search in</label>
+          <select class="header-search-cat d-none d-md-block" id="searchCategory" name="category">
+            <option value="">All categories</option>
+                <option value="phones">Smartphones</option>
+                <option value="computers">Laptops &amp; Tablets</option>
+                <option value="audio">Headphones &amp; Audio</option>
+                <option value="wearables">Smartwatches</option>
+                <option value="cameras">Cameras &amp; Drones</option>
+                <option value="displays">TV &amp; Monitors</option>
+                <option value="gaming">Gaming</option>
+                <option value="accessories">Accessories</option>
+          </select>
+          <label class="visually-hidden" for="searchInput">Search products</label>
+          <input class="header-search-input" id="searchInput" name="q" type="search" placeholder="Search phones, laptops, headphones..." autocomplete="off"
+                 aria-controls="searchResults" data-search-tip="Try &ldquo;phone&rdquo; or &ldquo;headphones&rdquo;.">
+          <button class="header-search-btn" type="submit" aria-label="Search"><i class="bi bi-search" aria-hidden="true"></i></button>
+          <div class="search-dropdown" id="searchResults" data-search-results aria-live="polite"></div>
+        </form>
+
+        <div class="language-switcher" role="group" aria-label="Language">
+          <button type="button" data-language="az" lang="az" aria-pressed="true">AZ</button>
+          <button type="button" data-language="en" lang="en" aria-pressed="false">EN</button>
+        </div>
+        <div class="shop-actions">
+          <a class="header-account d-none d-xl-flex" href="account.html">
+            <i class="bi bi-person" aria-hidden="true"></i>
+            <span><small>Hello, sign in</small><strong>My account</strong></span>
+          </a>
+          <a class="icon-btn d-none d-sm-grid d-xl-none" href="account.html" aria-label="My account"><i class="bi bi-person" aria-hidden="true"></i></a>
+          <a class="icon-btn d-none d-md-grid" href="compare.html" aria-label="Compare"><i class="bi bi-arrow-left-right" aria-hidden="true"></i><span class="count" data-compare-count>0</span></a>
+          <a class="icon-btn d-none d-sm-grid" href="wishlist.html" aria-label="Wishlist"><i class="bi bi-heart" aria-hidden="true"></i><span class="count" data-wishlist-count>0</span></a>
+          <button class="header-cart" type="button" data-bs-toggle="offcanvas" data-bs-target="#miniCart" aria-controls="miniCart" aria-label="Cart">
+            <span class="header-cart-icon"><i class="bi bi-bag" aria-hidden="true"></i><span class="count" data-cart-count>0</span></span>
+            <span class="header-cart-text d-none d-lg-flex"><small>Your cart</small><strong data-cart-subtotal>$0</strong></span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="header-nav d-none d-lg-block">
+      <div class="container">
+        <div class="header-nav-inner">
+          <div class="dropdown dept">
+            <button class="dept-toggle" type="button" data-bs-toggle="dropdown" data-bs-offset="0,0" aria-expanded="false">
+              <i class="bi bi-grid-3x3-gap-fill" aria-hidden="true"></i> All categories <i class="bi bi-chevron-down dept-caret" aria-hidden="true"></i>
+            </button>
+            <div class="dropdown-menu dept-menu">
+              <ul class="list-unstyled m-0">
+                  <li><a class="dropdown-item" href="shop0fec.html?category=phones"><i class="bi bi-phone" aria-hidden="true"></i>Smartphones</a></li>
+                  <li><a class="dropdown-item" href="shop288b.html?category=computers"><i class="bi bi-laptop" aria-hidden="true"></i>Laptops &amp; Tablets</a></li>
+                  <li><a class="dropdown-item" href="shop0212.html?category=audio"><i class="bi bi-headphones" aria-hidden="true"></i>Headphones &amp; Audio</a></li>
+                  <li><a class="dropdown-item" href="shop1fb2.html?category=wearables"><i class="bi bi-smartwatch" aria-hidden="true"></i>Smartwatches</a></li>
+                  <li><a class="dropdown-item" href="shop166e.html?category=cameras"><i class="bi bi-camera" aria-hidden="true"></i>Cameras &amp; Drones</a></li>
+                  <li><a class="dropdown-item" href="shopa4a0.html?category=displays"><i class="bi bi-display" aria-hidden="true"></i>TV &amp; Monitors</a></li>
+                  <li><a class="dropdown-item" href="shop427f.html?category=gaming"><i class="bi bi-controller" aria-hidden="true"></i>Gaming</a></li>
+                  <li><a class="dropdown-item" href="shopb8e2.html?category=accessories"><i class="bi bi-plug" aria-hidden="true"></i>Accessories</a></li>
+              </ul>
+              <a class="dept-all" href="shop.html">Browse all products <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+            </div>
+          </div>
+          <nav class="shop-nav" aria-label="Main navigation">
+            <ul class="shop-menu">
+              <li class="has-dropdown">
+                <a href="index.html">Home <i class="bi bi-chevron-down" aria-hidden="true"></i></a>
+                <ul class="submenu">
+                <li><a href="index.html">Home - Megastore</a></li>
+                <li><a href="index-2.html">Home - Product launch</a></li>
+                </ul>
+              </li>
+              <li class="has-mega">
+                <a href="shop.html">Shop <i class="bi bi-chevron-down" aria-hidden="true"></i></a>
+                <div class="mega-menu">
+                  <div class="mega-inner">
+                    <div class="row row-cols-4 g-4 flex-grow-1">
+                      <div class="col">
+                        <p class="mega-title"><i class="bi bi-phone" aria-hidden="true"></i> <a href="shop0fec.html?category=phones">Smartphones</a></p>
+                        <ul>
+                          <li><a href="shop0fec.html?category=phones">All smartphones</a></li>
+                          <li><a href="shopa63f.html?q=fold">Foldable phones</a></li>
+                          <li><a href="shop2b80.html?q=5g">5G phones</a></li>
+                          <li><a href="shop3ac9.html?brand=novix">Novix phones</a></li>
+                        </ul>
+                      </div>
+                      <div class="col">
+                        <p class="mega-title"><i class="bi bi-laptop" aria-hidden="true"></i> <a href="shop288b.html?category=computers">Laptops &amp; Tablets</a></p>
+                        <ul>
+                          <li><a href="shop34f5.html?q=laptop">Laptops</a></li>
+                          <li><a href="shop51fa.html?q=tablet">Tablets</a></li>
+                          <li><a href="shop2ec5.html?q=creator">Creator laptops</a></li>
+                          <li><a href="shop8a4e.html?q=keyboard">Keyboards</a></li>
+                        </ul>
+                      </div>
+                      <div class="col">
+                        <p class="mega-title"><i class="bi bi-headphones" aria-hidden="true"></i> <a href="shop0212.html?category=audio">Headphones &amp; Audio</a></p>
+                        <ul>
+                          <li><a href="shop696b.html?q=headphones">Headphones</a></li>
+                          <li><a href="shop982b.html?q=buds">Earbuds</a></li>
+                          <li><a href="shop48ca.html?q=speaker">Speakers</a></li>
+                          <li><a href="shopb3f3.html?q=noise">Noise cancelling</a></li>
+                        </ul>
+                      </div>
+                      <div class="col">
+                        <p class="mega-title"><i class="bi bi-smartwatch" aria-hidden="true"></i> <a href="shop1fb2.html?category=wearables">Smartwatches</a></p>
+                        <ul>
+                          <li><a href="shop1d6a.html?q=smartwatch">Smartwatches</a></li>
+                          <li><a href="shop9cf7.html?q=band">Fitness bands</a></li>
+                          <li><a href="shop884c.html?q=gps">GPS watches</a></li>
+                          <li><a href="shop1fb2.html?category=wearables">All wearables</a></li>
+                        </ul>
+                      </div>
+                      <div class="col">
+                        <p class="mega-title"><i class="bi bi-camera" aria-hidden="true"></i> <a href="shop166e.html?category=cameras">Cameras &amp; Drones</a></p>
+                        <ul>
+                          <li><a href="shop64aa.html?q=mirrorless">Mirrorless cameras</a></li>
+                          <li><a href="shop70d9.html?q=drone">Drones</a></li>
+                          <li><a href="shop4188.html?q=action">Action cameras</a></li>
+                          <li><a href="shop166e.html?category=cameras">All cameras</a></li>
+                        </ul>
+                      </div>
+                      <div class="col">
+                        <p class="mega-title"><i class="bi bi-display" aria-hidden="true"></i> <a href="shopa4a0.html?category=displays">TV &amp; Monitors</a></p>
+                        <ul>
+                          <li><a href="shopc2ef.html?q=oled">OLED TVs</a></li>
+                          <li><a href="shop8cbf.html?q=4k">4K monitors</a></li>
+                          <li><a href="shop2b34.html?q=gaming">Gaming monitors</a></li>
+                          <li><a href="shopa4a0.html?category=displays">All screens</a></li>
+                        </ul>
+                      </div>
+                      <div class="col">
+                        <p class="mega-title"><i class="bi bi-controller" aria-hidden="true"></i> <a href="shop427f.html?category=gaming">Gaming</a></p>
+                        <ul>
+                          <li><a href="shop8e26.html?q=console">Consoles</a></li>
+                          <li><a href="shopfaf8.html?q=controller">Controllers</a></li>
+                          <li><a href="shope737.html?q=vr">VR headsets</a></li>
+                          <li><a href="shop427f.html?category=gaming">All gaming</a></li>
+                        </ul>
+                      </div>
+                      <div class="col">
+                        <p class="mega-title"><i class="bi bi-plug" aria-hidden="true"></i> <a href="shopb8e2.html?category=accessories">Accessories</a></p>
+                        <ul>
+                          <li><a href="shop0108.html?q=charger">Chargers</a></li>
+                          <li><a href="shopfdf9.html?q=power">Power banks</a></li>
+                          <li><a href="shop8a4e.html?q=keyboard">Keyboards</a></li>
+                          <li><a href="shopb8e2.html?category=accessories">All accessories</a></li>
+                        </ul>
+                      </div>
+                    </div>
+                    <a class="mega-promo" href="product.html">
+                      <img src="assets/images/mega-promo.png" alt="" width="400" height="480" loading="lazy">
+                      <span class="mega-promo-text"><span class="eyebrow">Just landed</span><strong>Arcwave Nexus VR</strong><span>Save $50 this week</span></span>
+                    </a>
+                  </div>
+                </div>
+              </li>
+              <li><a href="deals.html">Deals <span class="menu-tag">Hot</span></a></li>
+              <li><a href="brands.html">Brands</a></li>
+              <li><a href="trade-in.html">Trade-in</a></li>
+              <li class="has-dropdown">
+                <a class="active" href="about.html">Pages <i class="bi bi-chevron-down" aria-hidden="true"></i></a>
+                <ul class="submenu submenu-cols">
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="product.html">Product details</a></li>
+                <li><a href="cart.html">Cart</a></li>
+                <li><a href="checkout.html">Checkout</a></li>
+                <li><a href="order-success.html">Order confirmed</a></li>
+                <li><a href="wishlist.html">Wishlist</a></li>
+                <li><a href="compare.html">Compare</a></li>
+                <li><a href="login.html">Sign in / Register</a></li>
+                <li><a href="account.html">My account</a></li>
+                <li><a href="track-order.html">Track order</a></li>
+                <li><a class="active" aria-current="page" href="about.html">About us</a></li>
+                <li><a href="contact.html">Stores &amp; contact</a></li>
+                <li><a href="faq.html">Help center</a></li>
+                <li><a href="policy.html">Warranty &amp; returns</a></li>
+                <li><a href="404.html">404 page</a></li>
+                </ul>
+              </li>
+              <li><a href="blog.html">Tech guides</a></li>
+            </ul>
+          </nav>
+          <a class="header-help" href="tel:+15550142200"><i class="bi bi-headset" aria-hidden="true"></i><span><small>Expert help, 7 days</small><strong>+1 (555) 014-2200</strong></span></a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== Mobile menu ===== -->
+  <div class="offcanvas offcanvas-start mobile-menu" role="dialog" data-bs-theme="dark" tabindex="-1" id="mobileMenu" aria-label="Mobile menu">
+    <div class="offcanvas-header">
+      <a href="index.html"><img src="assets/images/logo-light.svg" alt="Vantara" width="160" height="40"></a>
+      <button class="btn-close" type="button" data-bs-dismiss="offcanvas" aria-label="Close menu"></button>
+    </div>
+    <div class="offcanvas-body">
+      <nav aria-label="Mobile navigation">
+        <ul class="mobile-nav">
+      <li class="has-sub">
+        <a href="index.html">Home</a>
+        <button class="sub-toggle" type="button" aria-expanded="false" aria-label="Toggle Home submenu"><i class="bi bi-plus-lg" aria-hidden="true"></i></button>
+        <ul class="sub">
+          <li><a href="index.html">Home - Megastore</a></li>
+          <li><a href="index-2.html">Home - Product launch</a></li>
+        </ul>
+      </li>
+      <li class="has-sub">
+        <a href="shop.html">Shop</a>
+        <button class="sub-toggle" type="button" aria-expanded="false" aria-label="Toggle Shop submenu"><i class="bi bi-plus-lg" aria-hidden="true"></i></button>
+        <ul class="sub">
+          <li><a href="shop.html">Shop all</a></li>
+          <li><a href="shop0fec.html?category=phones">Smartphones</a></li>
+          <li><a href="shop288b.html?category=computers">Laptops &amp; Tablets</a></li>
+          <li><a href="shop0212.html?category=audio">Headphones &amp; Audio</a></li>
+          <li><a href="shop1fb2.html?category=wearables">Smartwatches</a></li>
+          <li><a href="shop166e.html?category=cameras">Cameras &amp; Drones</a></li>
+          <li><a href="shopa4a0.html?category=displays">TV &amp; Monitors</a></li>
+          <li><a href="shop427f.html?category=gaming">Gaming</a></li>
+          <li><a href="shopb8e2.html?category=accessories">Accessories</a></li>
+        </ul>
+      </li>
+      <li><a href="deals.html">Deals</a></li>
+      <li><a href="brands.html">Brands</a></li>
+      <li><a href="trade-in.html">Trade-in</a></li>
+      <li class="has-sub is-open">
+        <a class="active" href="about.html">Pages</a>
+        <button class="sub-toggle" type="button" aria-expanded="true" aria-label="Toggle Pages submenu"><i class="bi bi-plus-lg" aria-hidden="true"></i></button>
+        <ul class="sub">
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="product.html">Product details</a></li>
+          <li><a href="cart.html">Cart</a></li>
+          <li><a href="checkout.html">Checkout</a></li>
+          <li><a href="order-success.html">Order confirmed</a></li>
+          <li><a href="wishlist.html">Wishlist</a></li>
+          <li><a href="compare.html">Compare</a></li>
+          <li><a href="login.html">Sign in / Register</a></li>
+          <li><a href="account.html">My account</a></li>
+          <li><a href="track-order.html">Track order</a></li>
+          <li><a class="active" aria-current="page" href="about.html">About us</a></li>
+          <li><a href="contact.html">Stores &amp; contact</a></li>
+          <li><a href="faq.html">Help center</a></li>
+          <li><a href="policy.html">Warranty &amp; returns</a></li>
+          <li><a href="404.html">404 page</a></li>
+        </ul>
+      </li>
+      <li><a href="blog.html">Tech guides</a></li>
+        </ul>
+      </nav>
+      <p class="mobile-menu-title">Shop by category</p>
+      <ul class="mobile-cats">
+        <li><a href="shop0fec.html?category=phones"><i class="bi bi-phone" aria-hidden="true"></i>Smartphones</a></li>
+        <li><a href="shop288b.html?category=computers"><i class="bi bi-laptop" aria-hidden="true"></i>Laptops &amp; Tablets</a></li>
+        <li><a href="shop0212.html?category=audio"><i class="bi bi-headphones" aria-hidden="true"></i>Headphones &amp; Audio</a></li>
+        <li><a href="shop1fb2.html?category=wearables"><i class="bi bi-smartwatch" aria-hidden="true"></i>Smartwatches</a></li>
+        <li><a href="shop166e.html?category=cameras"><i class="bi bi-camera" aria-hidden="true"></i>Cameras &amp; Drones</a></li>
+        <li><a href="shopa4a0.html?category=displays"><i class="bi bi-display" aria-hidden="true"></i>TV &amp; Monitors</a></li>
+        <li><a href="shop427f.html?category=gaming"><i class="bi bi-controller" aria-hidden="true"></i>Gaming</a></li>
+        <li><a href="shopb8e2.html?category=accessories"><i class="bi bi-plug" aria-hidden="true"></i>Accessories</a></li>
+      </ul>
+      <a class="btn btn-accent w-100" href="deals.html">See today&rsquo;s deals</a>
+      <ul class="mobile-menu-contact">
+        <li><i class="bi bi-telephone" aria-hidden="true"></i><a href="tel:+15550142200">+1 (555) 014-2200</a></li>
+        <li><i class="bi bi-envelope" aria-hidden="true"></i><a href="mailto:support@vantara.com">support@vantara.com</a></li>
+        <li><i class="bi bi-geo-alt" aria-hidden="true"></i><a href="contact.html">Find a Vantara store</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- ===== Mini cart ===== -->
+  <div class="offcanvas offcanvas-end mini-cart" role="dialog" tabindex="-1" id="miniCart" aria-labelledby="miniCartTitle" data-free-shipping="99">
+    <div class="offcanvas-header">
+      <h2 class="offcanvas-title" id="miniCartTitle">Your cart <span class="mini-cart-count" data-cart-count-text>(0)</span></h2>
+      <button class="btn-close" type="button" data-bs-dismiss="offcanvas" aria-label="Close cart"></button>
+    </div>
+    <div class="shipping-progress" data-shipping-progress>
+      <p data-shipping-text>Spend $99 more for free delivery</p>
+      <div class="shipping-track"><span data-shipping-bar></span></div>
+    </div>
+    <div class="offcanvas-body">
+      <ul class="mini-cart-items" data-cart-items></ul>
+      <div class="mini-cart-empty" data-cart-empty>
+        <i class="bi bi-bag" aria-hidden="true"></i>
+        <p>Your cart is empty.</p>
+        <a class="btn btn-primary" href="shop.html">Start shopping</a>
+      </div>
+    </div>
+    <div class="mini-cart-footer" data-cart-footer>
+      <div class="mini-cart-total"><span>Subtotal</span><strong data-cart-subtotal>$0</strong></div>
+      <p class="mini-cart-note">Taxes and delivery are calculated at checkout.</p>
+      <div class="d-grid gap-2">
+        <a class="btn btn-primary" href="checkout.html">Checkout</a>
+        <a class="btn btn-outline-dark" href="cart.html">View cart</a>
+      </div>
+    </div>
+  </div>
+
+  <main id="main">
+    <!-- ===== About hero ===== -->
+    <section class="about-hero">
+      <div class="container">
+        <nav aria-label="Breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="index.html">Home</a></li><li class="breadcrumb-item active" aria-current="page">About us</li></ol></nav>
+        <div class="row g-4 g-xl-5 align-items-center">
+          <div class="col-lg-6">
+            <span class="eyebrow">Our story</span>
+            <h1 class="shop-hero-title">Tech that makes life better, sold by people who care</h1>
+            <p class="lead">Lorem ipsum dolor sit amet. We started as a small repair shop with one simple idea: help people choose the right tech, and keep it working for longer.</p>
+          </div>
+          <div class="col-lg-6">
+            <div class="about-hero-media"><img src="assets/images/about-store.png" alt="Inside a Vantara store" width="1200" height="800" fetchpriority="high"></div>
+          </div>
+        </div>
+        <ul class="about-stats">
+            <li><strong>48</strong><span>stores in 12 states</span></li>
+            <li><strong>2M+</strong><span>happy customers</span></li>
+            <li><strong>4.8</strong><span>average rating</span></li>
+            <li><strong>120K</strong><span>devices recycled</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== Values ===== -->
+    <section class="section-sm">
+      <div class="container">
+        <div class="shop-head text-center">
+          <div>
+
+            <h2 class="shop-title">What we stand for</h2>
+
+          </div>
+
+        </div>
+        <div class="row g-3 g-lg-4">
+          <div class="col-sm-6 col-lg-3" data-reveal data-reveal-delay="0">
+            <div class="value-card">
+              <i class="bi bi-chat-square-heart" aria-hidden="true"></i>
+              <h3>Honest advice</h3>
+              <p>Our experts are not paid on commission. They help you buy what you need, not the most expensive thing.</p>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-3" data-reveal data-reveal-delay="80">
+            <div class="value-card">
+              <i class="bi bi-tag" aria-hidden="true"></i>
+              <h3>Fair prices</h3>
+              <p>If you find it cheaper at a major retailer within 30 days, we refund the difference.</p>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-3" data-reveal data-reveal-delay="160">
+            <div class="value-card">
+              <i class="bi bi-shield-check" aria-hidden="true"></i>
+              <h3>Two years of cover</h3>
+              <p>Every product comes with our own 2-year warranty, on top of the brand's.</p>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-3" data-reveal data-reveal-delay="240">
+            <div class="value-card">
+              <i class="bi bi-recycle" aria-hidden="true"></i>
+              <h3>Tech that lasts</h3>
+              <p>We repair, refurbish and recycle, so your old devices never end up in a landfill.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Timeline ===== -->
+    <section class="section-sm pt-0">
+      <div class="container">
+        <div class="timeline-box">
+          <h2 class="shop-title">From one shop to 48 stores</h2>
+          <ol class="about-timeline">
+            <li data-reveal data-reveal-delay="0"><span class="tl-year">2012</span><h3>First store</h3><p>Maya Chen opens a small phone repair shop in Austin.</p></li>
+            <li data-reveal data-reveal-delay="60"><span class="tl-year">2016</span><h3>Online store</h3><p>We start shipping across the US, with next-day delivery.</p></li>
+            <li data-reveal data-reveal-delay="120"><span class="tl-year">2019</span><h3>Trade-in</h3><p>Our trade-in program gives old devices a second life.</p></li>
+            <li data-reveal data-reveal-delay="180"><span class="tl-year">2023</span><h3>Vantara Care</h3><p>Care and Care+ plans add repairs and loan devices.</p></li>
+            <li data-reveal data-reveal-delay="240"><span class="tl-year">2026</span><h3>48 stores</h3><p>And a team of 1,200 tech experts across 12 states.</p></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Team ===== -->
+    <section class="section-sm pt-0">
+      <div class="container">
+        <div class="shop-head">
+          <div>
+
+            <h2 class="shop-title">The people behind Vantara</h2>
+            <p class="section-text">Lorem ipsum dolor sit amet. 1,200 experts who love tech as much as you do.</p>
+          </div>
+          <a class="link-arrow" href="contact1aac.html?subject=careers">Join our team <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+        </div>
+        <div class="row g-3 g-lg-4">
+          <div class="col-6 col-lg-3" data-reveal data-reveal-delay="0">
+            <figure class="team-member">
+              <img src="assets/images/team-1.png" alt="Maya Chen" width="480" height="560" loading="lazy">
+              <figcaption><strong>Maya Chen</strong><span>Founder &amp; CEO</span></figcaption>
+            </figure>
+          </div>
+          <div class="col-6 col-lg-3" data-reveal data-reveal-delay="80">
+            <figure class="team-member">
+              <img src="assets/images/team-2.png" alt="David Okafor" width="480" height="560" loading="lazy">
+              <figcaption><strong>David Okafor</strong><span>Head of stores</span></figcaption>
+            </figure>
+          </div>
+          <div class="col-6 col-lg-3" data-reveal data-reveal-delay="160">
+            <figure class="team-member">
+              <img src="assets/images/team-3.png" alt="Lucia Romero" width="480" height="560" loading="lazy">
+              <figcaption><strong>Lucia Romero</strong><span>Repairs lead</span></figcaption>
+            </figure>
+          </div>
+          <div class="col-6 col-lg-3" data-reveal data-reveal-delay="240">
+            <figure class="team-member">
+              <img src="assets/images/team-4.png" alt="Sam Patel" width="480" height="560" loading="lazy">
+              <figcaption><strong>Sam Patel</strong><span>Tech expert</span></figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Sustainability ===== -->
+    <section class="section-sm pt-0">
+      <div class="container">
+        <div class="trade-band eco-band" data-reveal>
+          <div class="trade-copy">
+            <span class="eyebrow">Second life</span>
+            <h2>Every old device deserves a <em>second life</em></h2>
+            <p>Lorem ipsum dolor sit amet. We repair and resell what we can, and recycle the rest with certified partners. Bring any old device to a store, even if you did not buy it from us.</p>
+            <a class="btn btn-accent" href="trade-in.html">Trade in a device</a>
+          </div>
+          <ol class="trade-steps">
+            <li><i class="bi bi-recycle" aria-hidden="true"></i><strong>120,000</strong><span>devices recycled or refurbished</span></li>
+            <li><i class="bi bi-box2-heart" aria-hidden="true"></i><strong>100%</strong><span>plastic-free packaging since 2024</span></li>
+            <li><i class="bi bi-lightning-charge" aria-hidden="true"></i><strong>All</strong><span>stores run on renewable energy</span></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-sm pt-0">
+      <div class="container">
+        <div class="help-band">
+          <i class="bi bi-headset" aria-hidden="true"></i>
+          <div>
+            <h2>Want to talk to an expert?</h2>
+            <p>Visit one of our 48 stores, or call us 7 days a week.</p>
+          </div>
+          <a class="btn btn-accent btn-lg" href="contact.html">Find a store</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <section class="usp-strip usp-footer" aria-label="Why shop with us">
+    <div class="container">
+      <div class="usp-box">
+        <div class="row g-3 g-lg-4">
+        <div class="col-6 col-lg-3">
+          <div class="usp">
+            <i class="bi bi-truck" aria-hidden="true"></i>
+            <div><h3>Free delivery</h3><p>On orders over $99</p></div>
+          </div>
+        </div>
+        <div class="col-6 col-lg-3">
+          <div class="usp">
+            <i class="bi bi-arrow-repeat" aria-hidden="true"></i>
+            <div><h3>30-day returns</h3><p>Easy returns, no questions</p></div>
+          </div>
+        </div>
+        <div class="col-6 col-lg-3">
+          <div class="usp">
+            <i class="bi bi-shield-check" aria-hidden="true"></i>
+            <div><h3>2-year warranty</h3><p>On every product we sell</p></div>
+          </div>
+        </div>
+        <div class="col-6 col-lg-3">
+          <div class="usp">
+            <i class="bi bi-credit-card" aria-hidden="true"></i>
+            <div><h3>Pay in 4</h3><p>Interest-free with Vantara Pay</p></div>
+          </div>
+        </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Newsletter ===== -->
+  <section class="footer-news">
+    <div class="container">
+      <div class="footer-news-inner">
+        <div class="footer-news-text">
+          <i class="bi bi-envelope-paper" aria-hidden="true"></i>
+          <div>
+            <h2>Get $20 off your first order</h2>
+            <p>Deals, launches and buying guides. One email a week, never spam.</p>
+          </div>
+        </div>
+        <form class="footer-form needs-validation" action="#" method="post" novalidate data-success="You are in! Your $20 code is on its way.">
+          <label class="visually-hidden" for="footerEmail">Email address</label>
+          <input class="form-control" id="footerEmail" name="email" type="email" placeholder="Your email address" autocomplete="email" required>
+          <button class="btn btn-accent" type="submit">Subscribe</button>
+          <div class="invalid-feedback">Please enter a valid email address.</div>
+          <p class="form-note" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer class="shop-footer">
+    <div class="container">
+      <div class="row g-4 g-lg-5">
+        <div class="col-12 col-lg-4">
+          <a class="footer-logo" href="index.html"><img src="assets/images/logo-light.svg" alt="Vantara" width="160" height="40"></a>
+          <p class="footer-about">Lorem ipsum dolor sit amet, consectetur adipiscing elit. The latest phones, laptops, audio and smart tech, with expert help before and after you buy.</p>
+          <a class="footer-phone" href="tel:+15550142200"><i class="bi bi-headset" aria-hidden="true"></i><span><small>Got a question? Call us 7 days</small><strong>+1 (555) 014-2200</strong></span></a>
+          <ul class="social-links"><li><a href="#" aria-label="Facebook"><i class="bi bi-facebook" aria-hidden="true"></i></a></li><li><a href="#" aria-label="Instagram"><i class="bi bi-instagram" aria-hidden="true"></i></a></li><li><a href="#" aria-label="YouTube"><i class="bi bi-youtube" aria-hidden="true"></i></a></li><li><a href="#" aria-label="TikTok"><i class="bi bi-tiktok" aria-hidden="true"></i></a></li><li><a href="#" aria-label="X"><i class="bi bi-twitter-x" aria-hidden="true"></i></a></li></ul>
+        </div>
+        <div class="col-6 col-md-3 col-lg-2">
+          <h2 class="footer-title">Shop</h2>
+          <ul class="footer-links">
+            <li><a href="shop0fec.html?category=phones">Smartphones</a></li>
+            <li><a href="shop288b.html?category=computers">Laptops &amp; Tablets</a></li>
+            <li><a href="shop0212.html?category=audio">Headphones &amp; Audio</a></li>
+            <li><a href="shop1fb2.html?category=wearables">Smartwatches</a></li>
+            <li><a href="shop166e.html?category=cameras">Cameras &amp; Drones</a></li>
+            <li><a href="shopa4a0.html?category=displays">TV &amp; Monitors</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-md-3 col-lg-2">
+          <h2 class="footer-title">Help</h2>
+          <ul class="footer-links">
+            <li><a href="faq.html">Help center</a></li>
+            <li><a href="track-order.html">Track your order</a></li>
+            <li><a href="policy.html">Warranty &amp; returns</a></li>
+            <li><a href="trade-in.html">Trade-in</a></li>
+            <li><a href="contact.html">Contact us</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-md-3 col-lg-2">
+          <h2 class="footer-title">Company</h2>
+          <ul class="footer-links">
+            <li><a href="about.html">About us</a></li>
+            <li><a href="contact.html">Our stores</a></li>
+            <li><a href="brands.html">Brands</a></li>
+            <li><a href="blog.html">Tech guides</a></li>
+            <li><a href="deals.html">Deals</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-md-3 col-lg-2">
+          <h2 class="footer-title">Get the app</h2>
+          <div class="app-buttons">
+            <a class="app-btn" href="#"><i class="bi bi-apple" aria-hidden="true"></i><span><small>Download on the</small>App Store</span></a>
+            <a class="app-btn" href="#"><i class="bi bi-google-play" aria-hidden="true"></i><span><small>Get it on</small>Google Play</span></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span data-year>2026</span> Vantara. All rights reserved.</p>
+        <ul class="payment-icons" aria-label="Payment methods we accept">
+          <li><i class="bi bi-credit-card-2-front" aria-hidden="true"></i><span class="visually-hidden">Credit card</span></li>
+          <li><i class="bi bi-paypal" aria-hidden="true"></i><span class="visually-hidden">PayPal</span></li>
+          <li><i class="bi bi-apple" aria-hidden="true"></i><span class="visually-hidden">Apple Pay</span></li>
+          <li><i class="bi bi-google" aria-hidden="true"></i><span class="visually-hidden">Google Pay</span></li>
+          <li><i class="bi bi-bank" aria-hidden="true"></i><span class="visually-hidden">Bank transfer</span></li>
+        </ul>
+        <ul class="footer-bottom-links">
+          <li><a href="policy.html">Privacy</a></li>
+          <li><a href="policy.html">Terms</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== Quick view ===== -->
+  <div class="modal fade quick-view" role="dialog" id="quickView" tabindex="-1" aria-labelledby="quickViewTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content">
+        <button class="btn-close" type="button" data-bs-dismiss="modal" aria-label="Close"></button>
+        <div class="row g-0">
+          <div class="col-md-6">
+            <div class="qv-media"><img data-qv-image src="assets/images/p01.png" alt="" width="800" height="800"></div>
+          </div>
+          <div class="col-md-6">
+            <div class="qv-body" data-qv-product data-product-id="" data-name="" data-price="0" data-image="" data-url="product.html" data-variant="">
+              <p class="product-cat" data-qv-category></p>
+              <h2 class="qv-title" id="quickViewTitle" data-qv-name>Product</h2>
+              <div data-qv-rating></div>
+              <div class="summary-price" data-qv-price></div>
+              <p class="qv-text" data-qv-blurb></p>
+              <div class="option-group">
+                <p class="option-label">Color: <span data-qv-color></span></p>
+                <div class="swatch-list" data-qv-swatches></div>
+              </div>
+              <div class="buy-row">
+                <div class="qty">
+                  <button type="button" data-qty-minus aria-label="Decrease quantity"><i class="bi bi-dash" aria-hidden="true"></i></button>
+                  <input type="number" value="1" min="1" max="20" inputmode="numeric" aria-label="Quantity" data-qty-input>
+                  <button type="button" data-qty-plus aria-label="Increase quantity"><i class="bi bi-plus" aria-hidden="true"></i></button>
+                </div>
+                <button class="btn btn-primary flex-grow-1" type="button" data-add-to-cart>Add to cart</button>
+                <button class="icon-btn icon-btn-outline" type="button" data-wishlist-toggle aria-pressed="false" aria-label="Save to wishlist"><i class="bi bi-heart" aria-hidden="true"></i></button>
+              </div>
+              <a class="link-arrow" href="product.html">View full details <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== Notifications ===== -->
+  <div class="toast-container shop-toasts" id="shopToasts" aria-live="polite" aria-atomic="false"></div>
+
+  <!-- ===== Mobile shortcut bar ===== -->
+  <nav class="mobile-bar d-lg-none" aria-label="Shortcuts">
+    <a href="index.html"><i class="bi bi-house" aria-hidden="true"></i><span>Home</span></a>
+    <button type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu" aria-controls="mobileMenu"><i class="bi bi-grid" aria-hidden="true"></i><span>Categories</span></button>
+    <button type="button" data-search-focus><i class="bi bi-search" aria-hidden="true"></i><span>Search</span></button>
+    <a href="wishlist.html"><i class="bi bi-heart" aria-hidden="true"></i><span>Wishlist</span><span class="count" data-wishlist-count>0</span></a>
+    <button type="button" data-bs-toggle="offcanvas" data-bs-target="#miniCart" aria-controls="miniCart"><i class="bi bi-bag" aria-hidden="true"></i><span>Cart</span><span class="count" data-cart-count>0</span></button>
+  </nav>
+
+  <!-- Back to top -->
+  <button class="back-to-top" type="button" aria-label="Back to top">
+    <svg class="progress-ring" viewBox="0 0 52 52" aria-hidden="true"><circle cx="26" cy="26" r="24"/></svg>
+    <i class="bi bi-arrow-up" aria-hidden="true"></i>
+  </button>
+
+  <!-- Vendor JS -->
+  <script src="../../../../cdn.jsdelivr.net/npm/jquery%404.0.0/dist/jquery.min.js"></script>
+  <script src="../../../../cdn.jsdelivr.net/npm/bootstrap%405.3.9/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../../../../cdn.jsdelivr.net/npm/swiper%4014.4.0/swiper-bundle.min.js"></script>
+  <script src="../../../../cdn.jsdelivr.net/npm/glightbox%403.3.1/dist/js/glightbox.min.js"></script>
+
+  <!-- Template JS -->
+  <script src="assets/js/data/electronics-products.js"></script>
+  <script src="assets/js/i18n.js"></script>
+  <script src="assets/js/core.js"></script>
+  <script src="assets/js/shop.js"></script>
+  <script src="assets/js/assistant.js"></script>
+</body>
+
+<!-- Mirrored from templates.zikzen.com/vantara/demo/electronics/about.html by HTTrack Website Copier/3.x [XR&CO'2014], Wed, 23 Dec 2026 07:50:10 GMT -->
+</html>

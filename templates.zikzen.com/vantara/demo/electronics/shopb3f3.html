@@ -1,0 +1,1379 @@
+<!DOCTYPE html>
+<html lang="az">
+
+<!-- Mirrored from templates.zikzen.com/vantara/demo/electronics/shop.html?q=noise by HTTrack Website Copier/3.x [XR&CO'2014], Wed, 23 Dec 2026 07:50:05 GMT -->
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shop | Vantara Electronics</title>
+  <meta name="description" content="Shop phones, laptops, headphones, smartwatches, cameras, TVs and gaming gear. Filter by brand, price and rating.">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com/">
+  <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap">
+
+  <!-- Vendor CSS -->
+  <link rel="stylesheet" href="../../../../cdn.jsdelivr.net/npm/bootstrap%405.3.9/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="../../../../cdn.jsdelivr.net/npm/bootstrap-icons%401.13.1/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="../../../../cdn.jsdelivr.net/npm/swiper%4014.4.0/swiper-bundle.min.css">
+  <link rel="stylesheet" href="../../../../cdn.jsdelivr.net/npm/glightbox%403.3.1/dist/css/glightbox.min.css">
+
+  <!-- Template CSS -->
+  <link rel="stylesheet" href="assets/css/core.css">
+  <link rel="stylesheet" href="assets/css/electronics.css">
+  <link rel="stylesheet" href="assets/css/assistant.css">
+</head>
+<body class="demo-electronics" data-store="tech" data-image-height="800">
+  <a class="skip-link visually-hidden-focusable" href="#main">Skip to main content</a>
+
+  <!-- Preloader -->
+  <div class="preloader" aria-hidden="true">
+    <div class="preloader-spinner"></div>
+  </div>
+
+  <!-- ===== Top bar ===== -->
+  <div class="top-bar">
+    <div class="container">
+      <div class="top-bar-inner">
+        <p class="top-bar-text"><i class="bi bi-truck" aria-hidden="true"></i> Free delivery over $99 <span class="sep d-none d-md-inline" aria-hidden="true">&middot;</span> <span class="d-none d-md-inline">2-year warranty on everything</span></p>
+        <div class="top-bar-tools">
+          <a class="d-none d-lg-inline-flex" href="track-order.html"><i class="bi bi-box-seam" aria-hidden="true"></i> Track order</a>
+          <a class="d-none d-lg-inline-flex" href="contact.html"><i class="bi bi-geo-alt" aria-hidden="true"></i> Find a store</a>
+          <a class="d-none d-sm-inline-flex" href="faq.html"><i class="bi bi-question-circle" aria-hidden="true"></i> Help</a>
+          <div class="dropdown d-none d-lg-block">
+            <button class="tool-toggle dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Currency: USD">USD</button>
+            <ul class="dropdown-menu dropdown-menu-end">
+              <li><button class="dropdown-item active" type="button" aria-current="true">USD $</button></li>
+              <li><button class="dropdown-item" type="button">EUR &euro;</button></li>
+              <li><button class="dropdown-item" type="button">GBP &pound;</button></li>
+            </ul>
+          </div>
+          
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== Header ===== -->
+  <header class="shop-header" id="siteHeader">
+    <div class="container">
+      <div class="shop-header-inner">
+        <button class="icon-btn d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu" aria-controls="mobileMenu" aria-label="Open menu"><i class="bi bi-list" aria-hidden="true"></i></button>
+        <a class="logo" href="index.html" aria-label="Vantara home"><img src="assets/images/logo.svg" alt="Vantara" width="160" height="40"></a>
+
+        <form class="header-search" action="shop.html" method="get" role="search" data-search-dropdown>
+          <label class="visually-hidden" for="searchCategory">Search in</label>
+          <select class="header-search-cat d-none d-md-block" id="searchCategory" name="category">
+            <option value="">All categories</option>
+                <option value="phones">Smartphones</option>
+                <option value="computers">Laptops &amp; Tablets</option>
+                <option value="audio">Headphones &amp; Audio</option>
+                <option value="wearables">Smartwatches</option>
+                <option value="cameras">Cameras &amp; Drones</option>
+                <option value="displays">TV &amp; Monitors</option>
+                <option value="gaming">Gaming</option>
+                <option value="accessories">Accessories</option>
+          </select>
+          <label class="visually-hidden" for="searchInput">Search products</label>
+          <input class="header-search-input" id="searchInput" name="q" type="search" placeholder="Search phones, laptops, headphones..." autocomplete="off"
+                 aria-controls="searchResults" data-search-tip="Try &ldquo;phone&rdquo; or &ldquo;headphones&rdquo;.">
+          <button class="header-search-btn" type="submit" aria-label="Search"><i class="bi bi-search" aria-hidden="true"></i></button>
+          <div class="search-dropdown" id="searchResults" data-search-results aria-live="polite"></div>
+        </form>
+
+        <div class="language-switcher" role="group" aria-label="Language">
+          <button type="button" data-language="az" lang="az" aria-pressed="true">AZ</button>
+          <button type="button" data-language="en" lang="en" aria-pressed="false">EN</button>
+        </div>
+        <div class="shop-actions">
+          <a class="header-account d-none d-xl-flex" href="account.html">
+            <i class="bi bi-person" aria-hidden="true"></i>
+            <span><small>Hello, sign in</small><strong>My account</strong></span>
+          </a>
+          <a class="icon-btn d-none d-sm-grid d-xl-none" href="account.html" aria-label="My account"><i class="bi bi-person" aria-hidden="true"></i></a>
+          <a class="icon-btn d-none d-md-grid" href="compare.html" aria-label="Compare"><i class="bi bi-arrow-left-right" aria-hidden="true"></i><span class="count" data-compare-count>0</span></a>
+          <a class="icon-btn d-none d-sm-grid" href="wishlist.html" aria-label="Wishlist"><i class="bi bi-heart" aria-hidden="true"></i><span class="count" data-wishlist-count>0</span></a>
+          <button class="header-cart" type="button" data-bs-toggle="offcanvas" data-bs-target="#miniCart" aria-controls="miniCart" aria-label="Cart">
+            <span class="header-cart-icon"><i class="bi bi-bag" aria-hidden="true"></i><span class="count" data-cart-count>0</span></span>
+            <span class="header-cart-text d-none d-lg-flex"><small>Your cart</small><strong data-cart-subtotal>$0</strong></span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="header-nav d-none d-lg-block">
+      <div class="container">
+        <div class="header-nav-inner">
+          <div class="dropdown dept">
+            <button class="dept-toggle" type="button" data-bs-toggle="dropdown" data-bs-offset="0,0" aria-expanded="false">
+              <i class="bi bi-grid-3x3-gap-fill" aria-hidden="true"></i> All categories <i class="bi bi-chevron-down dept-caret" aria-hidden="true"></i>
+            </button>
+            <div class="dropdown-menu dept-menu">
+              <ul class="list-unstyled m-0">
+                  <li><a class="dropdown-item" href="shop0fec.html?category=phones"><i class="bi bi-phone" aria-hidden="true"></i>Smartphones</a></li>
+                  <li><a class="dropdown-item" href="shop288b.html?category=computers"><i class="bi bi-laptop" aria-hidden="true"></i>Laptops &amp; Tablets</a></li>
+                  <li><a class="dropdown-item" href="shop0212.html?category=audio"><i class="bi bi-headphones" aria-hidden="true"></i>Headphones &amp; Audio</a></li>
+                  <li><a class="dropdown-item" href="shop1fb2.html?category=wearables"><i class="bi bi-smartwatch" aria-hidden="true"></i>Smartwatches</a></li>
+                  <li><a class="dropdown-item" href="shop166e.html?category=cameras"><i class="bi bi-camera" aria-hidden="true"></i>Cameras &amp; Drones</a></li>
+                  <li><a class="dropdown-item" href="shopa4a0.html?category=displays"><i class="bi bi-display" aria-hidden="true"></i>TV &amp; Monitors</a></li>
+                  <li><a class="dropdown-item" href="shop427f.html?category=gaming"><i class="bi bi-controller" aria-hidden="true"></i>Gaming</a></li>
+                  <li><a class="dropdown-item" href="shopb8e2.html?category=accessories"><i class="bi bi-plug" aria-hidden="true"></i>Accessories</a></li>
+              </ul>
+              <a class="dept-all" href="shop.html">Browse all products <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+            </div>
+          </div>
+          <nav class="shop-nav" aria-label="Main navigation">
+            <ul class="shop-menu">
+              <li class="has-dropdown">
+                <a href="index.html">Home <i class="bi bi-chevron-down" aria-hidden="true"></i></a>
+                <ul class="submenu">
+                <li><a href="index.html">Home - Megastore</a></li>
+                <li><a href="index-2.html">Home - Product launch</a></li>
+                </ul>
+              </li>
+              <li class="has-mega">
+                <a class="active" href="shop.html">Shop <i class="bi bi-chevron-down" aria-hidden="true"></i></a>
+                <div class="mega-menu">
+                  <div class="mega-inner">
+                    <div class="row row-cols-4 g-4 flex-grow-1">
+                      <div class="col">
+                        <p class="mega-title"><i class="bi bi-phone" aria-hidden="true"></i> <a href="shop0fec.html?category=phones">Smartphones</a></p>
+                        <ul>
+                          <li><a href="shop0fec.html?category=phones">All smartphones</a></li>
+                          <li><a href="shopa63f.html?q=fold">Foldable phones</a></li>
+                          <li><a href="shop2b80.html?q=5g">5G phones</a></li>
+                          <li><a href="shop3ac9.html?brand=novix">Novix phones</a></li>
+                        </ul>
+                      </div>
+                      <div class="col">
+                        <p class="mega-title"><i class="bi bi-laptop" aria-hidden="true"></i> <a href="shop288b.html?category=computers">Laptops &amp; Tablets</a></p>
+                        <ul>
+                          <li><a href="shop34f5.html?q=laptop">Laptops</a></li>
+                          <li><a href="shop51fa.html?q=tablet">Tablets</a></li>
+                          <li><a href="shop2ec5.html?q=creator">Creator laptops</a></li>
+                          <li><a href="shop8a4e.html?q=keyboard">Keyboards</a></li>
+                        </ul>
+                      </div>
+                      <div class="col">
+                        <p class="mega-title"><i class="bi bi-headphones" aria-hidden="true"></i> <a href="shop0212.html?category=audio">Headphones &amp; Audio</a></p>
+                        <ul>
+                          <li><a href="shop696b.html?q=headphones">Headphones</a></li>
+                          <li><a href="shop982b.html?q=buds">Earbuds</a></li>
+                          <li><a href="shop48ca.html?q=speaker">Speakers</a></li>
+                          <li><a href="shopb3f3.html?q=noise">Noise cancelling</a></li>
+                        </ul>
+                      </div>
+                      <div class="col">
+                        <p class="mega-title"><i class="bi bi-smartwatch" aria-hidden="true"></i> <a href="shop1fb2.html?category=wearables">Smartwatches</a></p>
+                        <ul>
+                          <li><a href="shop1d6a.html?q=smartwatch">Smartwatches</a></li>
+                          <li><a href="shop9cf7.html?q=band">Fitness bands</a></li>
+                          <li><a href="shop884c.html?q=gps">GPS watches</a></li>
+                          <li><a href="shop1fb2.html?category=wearables">All wearables</a></li>
+                        </ul>
+                      </div>
+                      <div class="col">
+                        <p class="mega-title"><i class="bi bi-camera" aria-hidden="true"></i> <a href="shop166e.html?category=cameras">Cameras &amp; Drones</a></p>
+                        <ul>
+                          <li><a href="shop64aa.html?q=mirrorless">Mirrorless cameras</a></li>
+                          <li><a href="shop70d9.html?q=drone">Drones</a></li>
+                          <li><a href="shop4188.html?q=action">Action cameras</a></li>
+                          <li><a href="shop166e.html?category=cameras">All cameras</a></li>
+                        </ul>
+                      </div>
+                      <div class="col">
+                        <p class="mega-title"><i class="bi bi-display" aria-hidden="true"></i> <a href="shopa4a0.html?category=displays">TV &amp; Monitors</a></p>
+                        <ul>
+                          <li><a href="shopc2ef.html?q=oled">OLED TVs</a></li>
+                          <li><a href="shop8cbf.html?q=4k">4K monitors</a></li>
+                          <li><a href="shop2b34.html?q=gaming">Gaming monitors</a></li>
+                          <li><a href="shopa4a0.html?category=displays">All screens</a></li>
+                        </ul>
+                      </div>
+                      <div class="col">
+                        <p class="mega-title"><i class="bi bi-controller" aria-hidden="true"></i> <a href="shop427f.html?category=gaming">Gaming</a></p>
+                        <ul>
+                          <li><a href="shop8e26.html?q=console">Consoles</a></li>
+                          <li><a href="shopfaf8.html?q=controller">Controllers</a></li>
+                          <li><a href="shope737.html?q=vr">VR headsets</a></li>
+                          <li><a href="shop427f.html?category=gaming">All gaming</a></li>
+                        </ul>
+                      </div>
+                      <div class="col">
+                        <p class="mega-title"><i class="bi bi-plug" aria-hidden="true"></i> <a href="shopb8e2.html?category=accessories">Accessories</a></p>
+                        <ul>
+                          <li><a href="shop0108.html?q=charger">Chargers</a></li>
+                          <li><a href="shopfdf9.html?q=power">Power banks</a></li>
+                          <li><a href="shop8a4e.html?q=keyboard">Keyboards</a></li>
+                          <li><a href="shopb8e2.html?category=accessories">All accessories</a></li>
+                        </ul>
+                      </div>
+                    </div>
+                    <a class="mega-promo" href="product.html">
+                      <img src="assets/images/mega-promo.png" alt="" width="400" height="480" loading="lazy">
+                      <span class="mega-promo-text"><span class="eyebrow">Just landed</span><strong>Arcwave Nexus VR</strong><span>Save $50 this week</span></span>
+                    </a>
+                  </div>
+                </div>
+              </li>
+              <li><a href="deals.html">Deals <span class="menu-tag">Hot</span></a></li>
+              <li><a href="brands.html">Brands</a></li>
+              <li><a href="trade-in.html">Trade-in</a></li>
+              <li class="has-dropdown">
+                <a href="about.html">Pages <i class="bi bi-chevron-down" aria-hidden="true"></i></a>
+                <ul class="submenu submenu-cols">
+                <li><a class="active" aria-current="page" href="shop.html">Shop</a></li>
+                <li><a href="product.html">Product details</a></li>
+                <li><a href="cart.html">Cart</a></li>
+                <li><a href="checkout.html">Checkout</a></li>
+                <li><a href="order-success.html">Order confirmed</a></li>
+                <li><a href="wishlist.html">Wishlist</a></li>
+                <li><a href="compare.html">Compare</a></li>
+                <li><a href="login.html">Sign in / Register</a></li>
+                <li><a href="account.html">My account</a></li>
+                <li><a href="track-order.html">Track order</a></li>
+                <li><a href="about.html">About us</a></li>
+                <li><a href="contact.html">Stores &amp; contact</a></li>
+                <li><a href="faq.html">Help center</a></li>
+                <li><a href="policy.html">Warranty &amp; returns</a></li>
+                <li><a href="404.html">404 page</a></li>
+                </ul>
+              </li>
+              <li><a href="blog.html">Tech guides</a></li>
+            </ul>
+          </nav>
+          <a class="header-help" href="tel:+15550142200"><i class="bi bi-headset" aria-hidden="true"></i><span><small>Expert help, 7 days</small><strong>+1 (555) 014-2200</strong></span></a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== Mobile menu ===== -->
+  <div class="offcanvas offcanvas-start mobile-menu" role="dialog" data-bs-theme="dark" tabindex="-1" id="mobileMenu" aria-label="Mobile menu">
+    <div class="offcanvas-header">
+      <a href="index.html"><img src="assets/images/logo-light.svg" alt="Vantara" width="160" height="40"></a>
+      <button class="btn-close" type="button" data-bs-dismiss="offcanvas" aria-label="Close menu"></button>
+    </div>
+    <div class="offcanvas-body">
+      <nav aria-label="Mobile navigation">
+        <ul class="mobile-nav">
+      <li class="has-sub">
+        <a href="index.html">Home</a>
+        <button class="sub-toggle" type="button" aria-expanded="false" aria-label="Toggle Home submenu"><i class="bi bi-plus-lg" aria-hidden="true"></i></button>
+        <ul class="sub">
+          <li><a href="index.html">Home - Megastore</a></li>
+          <li><a href="index-2.html">Home - Product launch</a></li>
+        </ul>
+      </li>
+      <li class="has-sub is-open">
+        <a class="active" href="shop.html">Shop</a>
+        <button class="sub-toggle" type="button" aria-expanded="true" aria-label="Toggle Shop submenu"><i class="bi bi-plus-lg" aria-hidden="true"></i></button>
+        <ul class="sub">
+          <li><a class="active" aria-current="page" href="shop.html">Shop all</a></li>
+          <li><a href="shop0fec.html?category=phones">Smartphones</a></li>
+          <li><a href="shop288b.html?category=computers">Laptops &amp; Tablets</a></li>
+          <li><a href="shop0212.html?category=audio">Headphones &amp; Audio</a></li>
+          <li><a href="shop1fb2.html?category=wearables">Smartwatches</a></li>
+          <li><a href="shop166e.html?category=cameras">Cameras &amp; Drones</a></li>
+          <li><a href="shopa4a0.html?category=displays">TV &amp; Monitors</a></li>
+          <li><a href="shop427f.html?category=gaming">Gaming</a></li>
+          <li><a href="shopb8e2.html?category=accessories">Accessories</a></li>
+        </ul>
+      </li>
+      <li><a href="deals.html">Deals</a></li>
+      <li><a href="brands.html">Brands</a></li>
+      <li><a href="trade-in.html">Trade-in</a></li>
+      <li class="has-sub">
+        <a href="about.html">Pages</a>
+        <button class="sub-toggle" type="button" aria-expanded="false" aria-label="Toggle Pages submenu"><i class="bi bi-plus-lg" aria-hidden="true"></i></button>
+        <ul class="sub">
+          <li><a class="active" aria-current="page" href="shop.html">Shop</a></li>
+          <li><a href="product.html">Product details</a></li>
+          <li><a href="cart.html">Cart</a></li>
+          <li><a href="checkout.html">Checkout</a></li>
+          <li><a href="order-success.html">Order confirmed</a></li>
+          <li><a href="wishlist.html">Wishlist</a></li>
+          <li><a href="compare.html">Compare</a></li>
+          <li><a href="login.html">Sign in / Register</a></li>
+          <li><a href="account.html">My account</a></li>
+          <li><a href="track-order.html">Track order</a></li>
+          <li><a href="about.html">About us</a></li>
+          <li><a href="contact.html">Stores &amp; contact</a></li>
+          <li><a href="faq.html">Help center</a></li>
+          <li><a href="policy.html">Warranty &amp; returns</a></li>
+          <li><a href="404.html">404 page</a></li>
+        </ul>
+      </li>
+      <li><a href="blog.html">Tech guides</a></li>
+        </ul>
+      </nav>
+      <p class="mobile-menu-title">Shop by category</p>
+      <ul class="mobile-cats">
+        <li><a href="shop0fec.html?category=phones"><i class="bi bi-phone" aria-hidden="true"></i>Smartphones</a></li>
+        <li><a href="shop288b.html?category=computers"><i class="bi bi-laptop" aria-hidden="true"></i>Laptops &amp; Tablets</a></li>
+        <li><a href="shop0212.html?category=audio"><i class="bi bi-headphones" aria-hidden="true"></i>Headphones &amp; Audio</a></li>
+        <li><a href="shop1fb2.html?category=wearables"><i class="bi bi-smartwatch" aria-hidden="true"></i>Smartwatches</a></li>
+        <li><a href="shop166e.html?category=cameras"><i class="bi bi-camera" aria-hidden="true"></i>Cameras &amp; Drones</a></li>
+        <li><a href="shopa4a0.html?category=displays"><i class="bi bi-display" aria-hidden="true"></i>TV &amp; Monitors</a></li>
+        <li><a href="shop427f.html?category=gaming"><i class="bi bi-controller" aria-hidden="true"></i>Gaming</a></li>
+        <li><a href="shopb8e2.html?category=accessories"><i class="bi bi-plug" aria-hidden="true"></i>Accessories</a></li>
+      </ul>
+      <a class="btn btn-accent w-100" href="deals.html">See today&rsquo;s deals</a>
+      <ul class="mobile-menu-contact">
+        <li><i class="bi bi-telephone" aria-hidden="true"></i><a href="tel:+15550142200">+1 (555) 014-2200</a></li>
+        <li><i class="bi bi-envelope" aria-hidden="true"></i><a href="mailto:support@vantara.com">support@vantara.com</a></li>
+        <li><i class="bi bi-geo-alt" aria-hidden="true"></i><a href="contact.html">Find a Vantara store</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- ===== Mini cart ===== -->
+  <div class="offcanvas offcanvas-end mini-cart" role="dialog" tabindex="-1" id="miniCart" aria-labelledby="miniCartTitle" data-free-shipping="99">
+    <div class="offcanvas-header">
+      <h2 class="offcanvas-title" id="miniCartTitle">Your cart <span class="mini-cart-count" data-cart-count-text>(0)</span></h2>
+      <button class="btn-close" type="button" data-bs-dismiss="offcanvas" aria-label="Close cart"></button>
+    </div>
+    <div class="shipping-progress" data-shipping-progress>
+      <p data-shipping-text>Spend $99 more for free delivery</p>
+      <div class="shipping-track"><span data-shipping-bar></span></div>
+    </div>
+    <div class="offcanvas-body">
+      <ul class="mini-cart-items" data-cart-items></ul>
+      <div class="mini-cart-empty" data-cart-empty>
+        <i class="bi bi-bag" aria-hidden="true"></i>
+        <p>Your cart is empty.</p>
+        <a class="btn btn-primary" href="shop.html">Start shopping</a>
+      </div>
+    </div>
+    <div class="mini-cart-footer" data-cart-footer>
+      <div class="mini-cart-total"><span>Subtotal</span><strong data-cart-subtotal>$0</strong></div>
+      <p class="mini-cart-note">Taxes and delivery are calculated at checkout.</p>
+      <div class="d-grid gap-2">
+        <a class="btn btn-primary" href="checkout.html">Checkout</a>
+        <a class="btn btn-outline-dark" href="cart.html">View cart</a>
+      </div>
+    </div>
+  </div>
+
+  <main id="main">
+    <!-- ===== Page header ===== -->
+    <section class="shop-hero">
+      <div class="container">
+        <nav aria-label="Breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="index.html">Home</a></li><li class="breadcrumb-item active" aria-current="page">Shop</li></ol></nav>
+        <div class="shop-hero-row">
+          <div>
+            <h1 class="shop-hero-title" data-shop-title>All products</h1>
+            <p class="shop-hero-text">Lorem ipsum dolor sit amet. Phones, laptops, audio, cameras and more from the brands you trust.</p>
+          </div>
+          <a class="shop-hero-deal" href="deals.html"><i class="bi bi-lightning-charge-fill" aria-hidden="true"></i><span><strong>Weekly deals</strong> up to 30% off</span></a>
+        </div>
+        <ul class="cat-pills"><li><a class="cat-pill" href="shop0fec.html?category=phones"><i class="bi bi-phone" aria-hidden="true"></i>Smartphones</a></li><li><a class="cat-pill" href="shop288b.html?category=computers"><i class="bi bi-laptop" aria-hidden="true"></i>Laptops &amp; Tablets</a></li><li><a class="cat-pill" href="shop0212.html?category=audio"><i class="bi bi-headphones" aria-hidden="true"></i>Headphones &amp; Audio</a></li><li><a class="cat-pill" href="shop1fb2.html?category=wearables"><i class="bi bi-smartwatch" aria-hidden="true"></i>Smartwatches</a></li><li><a class="cat-pill" href="shop166e.html?category=cameras"><i class="bi bi-camera" aria-hidden="true"></i>Cameras &amp; Drones</a></li><li><a class="cat-pill" href="shopa4a0.html?category=displays"><i class="bi bi-display" aria-hidden="true"></i>TV &amp; Monitors</a></li><li><a class="cat-pill" href="shop427f.html?category=gaming"><i class="bi bi-controller" aria-hidden="true"></i>Gaming</a></li><li><a class="cat-pill" href="shopb8e2.html?category=accessories"><i class="bi bi-plug" aria-hidden="true"></i>Accessories</a></li></ul>
+      </div>
+    </section>
+
+    <!-- ===== Products ===== -->
+    <section class="section-sm shop-section">
+      <div class="container">
+        <div class="row g-4">
+          <!-- Filters: sidebar on desktop, slide-in panel on smaller screens -->
+          <div class="col-lg-3">
+            <aside class="offcanvas-lg offcanvas-start shop-filters" tabindex="-1" id="shopFilters" aria-labelledby="shopFiltersTitle">
+              <div class="offcanvas-header">
+                <h2 class="offcanvas-title" id="shopFiltersTitle">Filters</h2>
+                <button class="btn-close" type="button" data-bs-dismiss="offcanvas" data-bs-target="#shopFilters" aria-label="Close filters"></button>
+              </div>
+              <div class="offcanvas-body">
+                <form class="filter-form" id="filterForm" aria-label="Product filters">
+                  <div class="filter-group">
+                    <h3 class="filter-title">Category</h3>
+                    <ul class="filter-list">
+              <li>
+                <input class="form-check-input" type="checkbox" id="f-category-phones" name="category" value="phones">
+                <label class="form-check-label" for="f-category-phones">Smartphones</label><span class="filter-count">3</span>
+              </li>
+              <li>
+                <input class="form-check-input" type="checkbox" id="f-category-computers" name="category" value="computers">
+                <label class="form-check-label" for="f-category-computers">Laptops &amp; Tablets</label><span class="filter-count">3</span>
+              </li>
+              <li>
+                <input class="form-check-input" type="checkbox" id="f-category-audio" name="category" value="audio">
+                <label class="form-check-label" for="f-category-audio">Headphones &amp; Audio</label><span class="filter-count">3</span>
+              </li>
+              <li>
+                <input class="form-check-input" type="checkbox" id="f-category-wearables" name="category" value="wearables">
+                <label class="form-check-label" for="f-category-wearables">Smartwatches</label><span class="filter-count">3</span>
+              </li>
+              <li>
+                <input class="form-check-input" type="checkbox" id="f-category-cameras" name="category" value="cameras">
+                <label class="form-check-label" for="f-category-cameras">Cameras &amp; Drones</label><span class="filter-count">3</span>
+              </li>
+              <li>
+                <input class="form-check-input" type="checkbox" id="f-category-displays" name="category" value="displays">
+                <label class="form-check-label" for="f-category-displays">TV &amp; Monitors</label><span class="filter-count">3</span>
+              </li>
+              <li>
+                <input class="form-check-input" type="checkbox" id="f-category-gaming" name="category" value="gaming">
+                <label class="form-check-label" for="f-category-gaming">Gaming</label><span class="filter-count">3</span>
+              </li>
+              <li>
+                <input class="form-check-input" type="checkbox" id="f-category-accessories" name="category" value="accessories">
+                <label class="form-check-label" for="f-category-accessories">Accessories</label><span class="filter-count">3</span>
+              </li>
+                    </ul>
+                  </div>
+                  <div class="filter-group">
+                    <h3 class="filter-title">Brand</h3>
+                    <ul class="filter-list">
+              <li>
+                <input class="form-check-input" type="checkbox" id="f-brand-arcwave" name="brand" value="arcwave">
+                <label class="form-check-label" for="f-brand-arcwave">Arcwave</label><span class="filter-count">3</span>
+              </li>
+              <li>
+                <input class="form-check-input" type="checkbox" id="f-brand-helix" name="brand" value="helix">
+                <label class="form-check-label" for="f-brand-helix">Helix</label><span class="filter-count">4</span>
+              </li>
+              <li>
+                <input class="form-check-input" type="checkbox" id="f-brand-kestrel" name="brand" value="kestrel">
+                <label class="form-check-label" for="f-brand-kestrel">Kestrel</label><span class="filter-count">3</span>
+              </li>
+              <li>
+                <input class="form-check-input" type="checkbox" id="f-brand-lumio" name="brand" value="lumio">
+                <label class="form-check-label" for="f-brand-lumio">Lumio</label><span class="filter-count">3</span>
+              </li>
+              <li>
+                <input class="form-check-input" type="checkbox" id="f-brand-novix" name="brand" value="novix">
+                <label class="form-check-label" for="f-brand-novix">Novix</label><span class="filter-count">3</span>
+              </li>
+              <li>
+                <input class="form-check-input" type="checkbox" id="f-brand-orbit" name="brand" value="orbit">
+                <label class="form-check-label" for="f-brand-orbit">Orbit</label><span class="filter-count">3</span>
+              </li>
+              <li>
+                <input class="form-check-input" type="checkbox" id="f-brand-pulse" name="brand" value="pulse">
+                <label class="form-check-label" for="f-brand-pulse">Pulse</label><span class="filter-count">2</span>
+              </li>
+              <li>
+                <input class="form-check-input" type="checkbox" id="f-brand-zentro" name="brand" value="zentro">
+                <label class="form-check-label" for="f-brand-zentro">Zentro</label><span class="filter-count">3</span>
+              </li>
+                    </ul>
+                  </div>
+                  <div class="filter-group">
+                    <h3 class="filter-title">Price</h3>
+                    <div class="price-range" data-price-range data-min="0" data-max="2500">
+                      <div class="price-slider">
+                        <span class="price-slider-fill" data-range-fill></span>
+                        <input type="range" min="0" max="2500" step="10" value="0" aria-label="Minimum price" data-range-min>
+                        <input type="range" min="0" max="2500" step="10" value="2500" aria-label="Maximum price" data-range-max>
+                      </div>
+                      <div class="price-inputs">
+                        <label><span>Min $</span><input class="form-control form-control-sm" type="number" min="0" max="2500" step="10" value="0" name="min_price" data-price-min></label>
+                        <label><span>Max $</span><input class="form-control form-control-sm" type="number" min="0" max="2500" step="10" value="2500" name="max_price" data-price-max></label>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="filter-group">
+                    <h3 class="filter-title">Deals &amp; offers</h3>
+                    <ul class="filter-list">
+              <li>
+                <input class="form-check-input" type="checkbox" id="f-offer-sale" name="offer" value="sale">
+                <label class="form-check-label" for="f-offer-sale">On sale</label><span class="filter-count">7</span>
+              </li>
+              <li>
+                <input class="form-check-input" type="checkbox" id="f-offer-new" name="offer" value="new">
+                <label class="form-check-label" for="f-offer-new">New arrivals</label><span class="filter-count">6</span>
+              </li>
+              <li>
+                <input class="form-check-input" type="checkbox" id="f-offer-free-delivery" name="offer" value="free-delivery">
+                <label class="form-check-label" for="f-offer-free-delivery">Free delivery</label><span class="filter-count">21</span>
+              </li>
+                    </ul>
+                  </div>
+                  <div class="filter-group">
+                    <h3 class="filter-title">Customer rating</h3>
+                    <ul class="filter-list">
+                      <li><input class="form-check-input" type="radio" id="f-rate-all" name="rating" value="0" checked><label class="form-check-label" for="f-rate-all">Any rating</label></li>
+                      <li><input class="form-check-input" type="radio" id="f-rate-45" name="rating" value="4.5"><label class="form-check-label" for="f-rate-45">4.5 stars &amp; up</label></li>
+                      <li><input class="form-check-input" type="radio" id="f-rate-4" name="rating" value="4"><label class="form-check-label" for="f-rate-4">4 stars &amp; up</label></li>
+                    </ul>
+                  </div>
+                  <div class="filter-group">
+                    <h3 class="filter-title">Availability</h3>
+                    <div class="form-check form-switch">
+                      <input class="form-check-input" type="checkbox" role="switch" id="f-stock" name="stock" value="1">
+                      <label class="form-check-label" for="f-stock">In stock only</label>
+                    </div>
+                  </div>
+                  <div class="filter-actions">
+                    <button class="btn btn-outline-dark" type="reset" data-filter-reset>Clear all</button>
+                    <button class="btn btn-primary d-lg-none" type="button" data-bs-dismiss="offcanvas" data-bs-target="#shopFilters">Show <span data-result-count>24</span> results</button>
+                  </div>
+                </form>
+                <a class="filter-promo d-none d-lg-flex" href="trade-in.html">
+                  <i class="bi bi-arrow-left-right" aria-hidden="true"></i>
+                  <span><strong>Trade in &amp; save</strong>Up to $600 off your new phone</span>
+                </a>
+              </div>
+            </aside>
+          </div>
+
+          <div class="col-lg-9">
+            <div class="shop-toolbar">
+              <button class="btn btn-outline-dark btn-sm d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#shopFilters" aria-controls="shopFilters"><i class="bi bi-sliders" aria-hidden="true"></i> Filters</button>
+              <p class="result-text" aria-live="polite">Showing <strong data-visible-count>12</strong> of <strong data-result-count>24</strong> products</p>
+              <div class="toolbar-right">
+                <label class="visually-hidden" for="shopSort">Sort products</label>
+                <select class="form-select form-select-sm" id="shopSort" data-shop-sort>
+                  <option value="featured">Featured</option>
+                  <option value="newest">Newest</option>
+                  <option value="price-asc">Price: low to high</option>
+                  <option value="price-desc">Price: high to low</option>
+                  <option value="rating">Top rated</option>
+                </select>
+                <div class="view-toggle" role="group" aria-label="View">
+                  <button class="active" type="button" data-view="grid" aria-pressed="true" aria-label="Grid view"><i class="bi bi-grid-3x3-gap" aria-hidden="true"></i></button>
+                  <button type="button" data-view="list" aria-pressed="false" aria-label="List view"><i class="bi bi-list-ul" aria-hidden="true"></i></button>
+                </div>
+              </div>
+            </div>
+            <ul class="active-filters" data-active-filters aria-label="Active filters"></ul>
+
+            <div class="row row-cols-2 row-cols-md-3 g-3 shop-grid" id="shopGrid" data-page-size="12">
+            <div class="col" data-shop-item data-category="phones" data-brand="novix" data-offer="sale free-delivery" data-colors="black blue gold" data-price="999" data-rating="4.8" data-stock="1" data-added="22" data-popularity="342" data-search="novix edge 15 pro smartphones novix 6.7&quot; oled &middot; 256 gb &middot; 50 mp a pro camera system, an all-day battery and a bright 120 hz display in a light titanium frame. midnight black glacier blue desert gold">
+              <article class="product-card" data-product-id="novix-edge-15-pro" data-name="Novix Edge 15 Pro" data-price="999" data-image="assets/images/p01.png" data-url="product.html" data-variant="Midnight black">
+                <div class="product-media">
+                  <a class="product-image" href="product.html" tabindex="-1" aria-hidden="true">
+                    <img class="img-main" src="assets/images/p01.png" alt="" width="800" height="800">
+                    <img class="img-hover" src="assets/images/p01-alt.png" alt="" width="800" height="800" loading="lazy">
+                  </a>
+                  <div class="product-badges"><span class="badge-tag badge-sale">-9%</span></div>
+                  <div class="product-tools">
+                    <button class="tool-btn" type="button" data-wishlist-toggle aria-pressed="false" aria-label="Save Novix Edge 15 Pro to wishlist"><i class="bi bi-heart" aria-hidden="true"></i></button>
+                    <button class="tool-btn" type="button" data-quick-view aria-label="Quick view: Novix Edge 15 Pro"><i class="bi bi-eye" aria-hidden="true"></i></button>
+                    <button class="tool-btn" type="button" data-compare-toggle aria-pressed="false" aria-label="Compare Novix Edge 15 Pro"><i class="bi bi-arrow-left-right" aria-hidden="true"></i></button>
+                  </div>
+                  <button class="product-add" type="button" data-add-to-cart><i class="bi bi-bag-plus" aria-hidden="true"></i> Add to cart</button>
+                </div>
+                <div class="product-body">
+                  <p class="product-cat">Novix</p>
+                  <h3 class="product-title"><a href="product.html">Novix Edge 15 Pro</a></h3>
+                  <div class="rating rating-sm"><span class="stars" role="img" aria-label="Rated 4.8 out of 5"><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-half" aria-hidden="true"></i></span> <span class="rating-count">(342)</span></div>
+                  <div class="product-price"><span class="price">$999</span> <del><span class="visually-hidden">Was </span>$1,099</del></div>
+                  <ul class="product-swatches" aria-label="Colors"><li><button class="swatch is-active" type="button" style="--swatch: #22252b" data-swatch-image="assets/images/p01.png" data-swatch-name="Midnight black" aria-pressed="true" aria-label="Midnight black"></button></li><li><button class="swatch" type="button" style="--swatch: #9fc4e8" data-swatch-image="assets/images/p01-blue.png" data-swatch-name="Glacier blue" aria-pressed="false" aria-label="Glacier blue"></button></li><li><button class="swatch" type="button" style="--swatch: #e2cda4" data-swatch-image="assets/images/p01-gold.png" data-swatch-name="Desert gold" aria-pressed="false" aria-label="Desert gold"></button></li></ul>
+                  <p class="product-specs">6.7&quot; OLED &middot; 256 GB &middot; 50 MP</p>
+                  <p class="product-desc">A pro camera system, an all-day battery and a bright 120 Hz display in a light titanium frame.</p>
+                </div>
+              </article>
+            </div>
+            <div class="col" data-shop-item data-category="phones" data-brand="arcwave" data-offer="new free-delivery" data-colors="mint graphite" data-price="549" data-rating="4.5" data-stock="1" data-added="23" data-popularity="128" data-search="arcwave mira 8 smartphones arcwave 6.4&quot; amoled &middot; 128 gb &middot; 5g everything you need in a phone, with a fast 5g chip and a camera that loves low light. mint graphite">
+              <article class="product-card" data-product-id="arcwave-mira-8" data-name="Arcwave Mira 8" data-price="549" data-image="assets/images/p02.png" data-url="product.html" data-variant="Mint">
+                <div class="product-media">
+                  <a class="product-image" href="product.html" tabindex="-1" aria-hidden="true">
+                    <img class="img-main" src="assets/images/p02.png" alt="" width="800" height="800">
+                    <img class="img-hover" src="assets/images/p02-alt.png" alt="" width="800" height="800" loading="lazy">
+                  </a>
+                  <div class="product-badges"><span class="badge-tag badge-new">New</span></div>
+                  <div class="product-tools">
+                    <button class="tool-btn" type="button" data-wishlist-toggle aria-pressed="false" aria-label="Save Arcwave Mira 8 to wishlist"><i class="bi bi-heart" aria-hidden="true"></i></button>
+                    <button class="tool-btn" type="button" data-quick-view aria-label="Quick view: Arcwave Mira 8"><i class="bi bi-eye" aria-hidden="true"></i></button>
+                    <button class="tool-btn" type="button" data-compare-toggle aria-pressed="false" aria-label="Compare Arcwave Mira 8"><i class="bi bi-arrow-left-right" aria-hidden="true"></i></button>
+                  </div>
+                  <button class="product-add" type="button" data-add-to-cart><i class="bi bi-bag-plus" aria-hidden="true"></i> Add to cart</button>
+                </div>
+                <div class="product-body">
+                  <p class="product-cat">Arcwave</p>
+                  <h3 class="product-title"><a href="product.html">Arcwave Mira 8</a></h3>
+                  <div class="rating rating-sm"><span class="stars" role="img" aria-label="Rated 4.5 out of 5"><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-half" aria-hidden="true"></i></span> <span class="rating-count">(128)</span></div>
+                  <div class="product-price"><span class="price">$549</span></div>
+                  <ul class="product-swatches" aria-label="Colors"><li><button class="swatch is-active" type="button" style="--swatch: #b9e2cf" data-swatch-image="assets/images/p02.png" data-swatch-name="Mint" aria-pressed="true" aria-label="Mint"></button></li><li><button class="swatch" type="button" style="--swatch: #55595f" data-swatch-image="assets/images/p02-graphite.png" data-swatch-name="Graphite" aria-pressed="false" aria-label="Graphite"></button></li></ul>
+                  <p class="product-specs">6.4&quot; AMOLED &middot; 128 GB &middot; 5G</p>
+                  <p class="product-desc">Everything you need in a phone, with a fast 5G chip and a camera that loves low light.</p>
+                </div>
+              </article>
+            </div>
+            <div class="col" data-shop-item data-category="phones" data-brand="lumio" data-offer="free-delivery" data-colors="graphite violet" data-price="1499" data-rating="4.6" data-stock="1" data-added="18" data-popularity="87" data-search="lumio flex fold smartphones lumio 7.8&quot; foldable &middot; 512 gb a phone that opens into a small tablet, with a crease-free inner screen and a hinge that stays put. graphite lilac">
+              <article class="product-card" data-product-id="lumio-flex-fold" data-name="Lumio Flex Fold" data-price="1499" data-image="assets/images/p03.png" data-url="product.html" data-variant="Graphite">
+                <div class="product-media">
+                  <a class="product-image" href="product.html" tabindex="-1" aria-hidden="true">
+                    <img class="img-main" src="assets/images/p03.png" alt="" width="800" height="800">
+                    <img class="img-hover" src="assets/images/p03-alt.png" alt="" width="800" height="800" loading="lazy">
+                  </a>
+                  <div class="product-badges"></div>
+                  <div class="product-tools">
+                    <button class="tool-btn" type="button" data-wishlist-toggle aria-pressed="false" aria-label="Save Lumio Flex Fold to wishlist"><i class="bi bi-heart" aria-hidden="true"></i></button>
+                    <button class="tool-btn" type="button" data-quick-view aria-label="Quick view: Lumio Flex Fold"><i class="bi bi-eye" aria-hidden="true"></i></button>
+                    <button class="tool-btn" type="button" data-compare-toggle aria-pressed="false" aria-label="Compare Lumio Flex Fold"><i class="bi bi-arrow-left-right" aria-hidden="true"></i></button>
+                  </div>
+                  <button class="product-add" type="button" data-add-to-cart><i class="bi bi-bag-plus" aria-hidden="true"></i> Add to cart</button>
+                </div>
+                <div class="product-body">
+                  <p class="product-cat">Lumio</p>
+                  <h3 class="product-title"><a href="product.html">Lumio Flex Fold</a></h3>
+                  <div class="rating rating-sm"><span class="stars" role="img" aria-label="Rated 4.6 out of 5"><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-half" aria-hidden="true"></i></span> <span class="rating-count">(87)</span></div>
+                  <div class="product-price"><span class="price">$1,499</span></div>
+                  <ul class="product-swatches" aria-label="Colors"><li><button class="swatch is-active" type="button" style="--swatch: #55595f" data-swatch-image="assets/images/p03.png" data-swatch-name="Graphite" aria-pressed="true" aria-label="Graphite"></button></li><li><button class="swatch" type="button" style="--swatch: #c9b8f0" data-swatch-image="assets/images/p03-violet.png" data-swatch-name="Lilac" aria-pressed="false" aria-label="Lilac"></button></li></ul>
+                  <p class="product-specs">7.8&quot; foldable &middot; 512 GB</p>
+                  <p class="product-desc">A phone that opens into a small tablet, with a crease-free inner screen and a hinge that stays put.</p>
+                </div>
+              </article>
+            </div>
+            <div class="col" data-shop-item data-category="computers" data-brand="kestrel" data-offer="free-delivery" data-colors="silver graphite" data-price="1199" data-rating="4.8" data-stock="1" data-added="16" data-popularity="215" data-search="kestrel slate 14 laptop laptops &amp; tablets kestrel 14&quot; 2.8k &middot; 16 gb &middot; 512 gb ssd a thin, quiet laptop with a sharp 2.8k screen and battery life that lasts the whole working day. silver graphite">
+              <article class="product-card" data-product-id="kestrel-slate-14" data-name="Kestrel Slate 14 Laptop" data-price="1199" data-image="assets/images/p04.png" data-url="product.html" data-variant="Silver">
+                <div class="product-media">
+                  <a class="product-image" href="product.html" tabindex="-1" aria-hidden="true">
+                    <img class="img-main" src="assets/images/p04.png" alt="" width="800" height="800">
+                    <img class="img-hover" src="assets/images/p04-alt.png" alt="" width="800" height="800" loading="lazy">
+                  </a>
+                  <div class="product-badges"><span class="badge-tag badge-best">Bestseller</span></div>
+                  <div class="product-tools">
+                    <button class="tool-btn" type="button" data-wishlist-toggle aria-pressed="false" aria-label="Save Kestrel Slate 14 Laptop to wishlist"><i class="bi bi-heart" aria-hidden="true"></i></button>
+                    <button class="tool-btn" type="button" data-quick-view aria-label="Quick view: Kestrel Slate 14 Laptop"><i class="bi bi-eye" aria-hidden="true"></i></button>
+                    <button class="tool-btn" type="button" data-compare-toggle aria-pressed="false" aria-label="Compare Kestrel Slate 14 Laptop"><i class="bi bi-arrow-left-right" aria-hidden="true"></i></button>
+                  </div>
+                  <button class="product-add" type="button" data-add-to-cart><i class="bi bi-bag-plus" aria-hidden="true"></i> Add to cart</button>
+                </div>
+                <div class="product-body">
+                  <p class="product-cat">Kestrel</p>
+                  <h3 class="product-title"><a href="product.html">Kestrel Slate 14 Laptop</a></h3>
+                  <div class="rating rating-sm"><span class="stars" role="img" aria-label="Rated 4.8 out of 5"><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-half" aria-hidden="true"></i></span> <span class="rating-count">(215)</span></div>
+                  <div class="product-price"><span class="price">$1,199</span></div>
+                  <ul class="product-swatches" aria-label="Colors"><li><button class="swatch is-active" type="button" style="--swatch: #d3d7dd" data-swatch-image="assets/images/p04.png" data-swatch-name="Silver" aria-pressed="true" aria-label="Silver"></button></li><li><button class="swatch" type="button" style="--swatch: #55595f" data-swatch-image="assets/images/p04-graphite.png" data-swatch-name="Graphite" aria-pressed="false" aria-label="Graphite"></button></li></ul>
+                  <p class="product-specs">14&quot; 2.8K &middot; 16 GB &middot; 512 GB SSD</p>
+                  <p class="product-desc">A thin, quiet laptop with a sharp 2.8K screen and battery life that lasts the whole working day.</p>
+                </div>
+              </article>
+            </div>
+            <div class="col" data-shop-item data-category="computers" data-brand="helix" data-offer="sale free-delivery" data-colors="graphite" data-price="2299" data-rating="4.7" data-stock="1" data-added="14" data-popularity="96" data-search="helix pro 16 creator laptop laptops &amp; tablets helix 16&quot; mini-led &middot; 32 gb &middot; 1 tb serious power for video and 3d work, with a colour-accurate mini-led screen and a cool, quiet fan system. graphite">
+              <article class="product-card" data-product-id="helix-pro-16" data-name="Helix Pro 16 Creator Laptop" data-price="2299" data-image="assets/images/p05.png" data-url="product.html" data-variant="Graphite">
+                <div class="product-media">
+                  <a class="product-image" href="product.html" tabindex="-1" aria-hidden="true">
+                    <img class="img-main" src="assets/images/p05.png" alt="" width="800" height="800">
+                    <img class="img-hover" src="assets/images/p05-alt.png" alt="" width="800" height="800" loading="lazy">
+                  </a>
+                  <div class="product-badges"><span class="badge-tag badge-sale">-8%</span></div>
+                  <div class="product-tools">
+                    <button class="tool-btn" type="button" data-wishlist-toggle aria-pressed="false" aria-label="Save Helix Pro 16 Creator Laptop to wishlist"><i class="bi bi-heart" aria-hidden="true"></i></button>
+                    <button class="tool-btn" type="button" data-quick-view aria-label="Quick view: Helix Pro 16 Creator Laptop"><i class="bi bi-eye" aria-hidden="true"></i></button>
+                    <button class="tool-btn" type="button" data-compare-toggle aria-pressed="false" aria-label="Compare Helix Pro 16 Creator Laptop"><i class="bi bi-arrow-left-right" aria-hidden="true"></i></button>
+                  </div>
+                  <button class="product-add" type="button" data-add-to-cart><i class="bi bi-bag-plus" aria-hidden="true"></i> Add to cart</button>
+                </div>
+                <div class="product-body">
+                  <p class="product-cat">Helix</p>
+                  <h3 class="product-title"><a href="product.html">Helix Pro 16 Creator Laptop</a></h3>
+                  <div class="rating rating-sm"><span class="stars" role="img" aria-label="Rated 4.7 out of 5"><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-half" aria-hidden="true"></i></span> <span class="rating-count">(96)</span></div>
+                  <div class="product-price"><span class="price">$2,299</span> <del><span class="visually-hidden">Was </span>$2,499</del></div>
+                  <ul class="product-swatches" aria-label="Colors"><li><button class="swatch is-active" type="button" style="--swatch: #55595f" data-swatch-image="assets/images/p05.png" data-swatch-name="Graphite" aria-pressed="true" aria-label="Graphite"></button></li></ul>
+                  <p class="product-specs">16&quot; Mini-LED &middot; 32 GB &middot; 1 TB</p>
+                  <p class="product-desc">Serious power for video and 3D work, with a colour-accurate Mini-LED screen and a cool, quiet fan system.</p>
+                </div>
+              </article>
+            </div>
+            <div class="col" data-shop-item data-category="computers" data-brand="novix" data-offer="new free-delivery" data-colors="silver blue" data-price="649" data-rating="4.6" data-stock="1" data-added="21" data-popularity="154" data-search="novix canvas 11 tablet laptops &amp; tablets novix 11&quot; 120 hz &middot; 256 gb &middot; pen a light tablet for notes, drawing and films, with a pen that clips on and charges by magnet. silver glacier blue">
+              <article class="product-card" data-product-id="novix-canvas-11" data-name="Novix Canvas 11 Tablet" data-price="649" data-image="assets/images/p06.png" data-url="product.html" data-variant="Silver">
+                <div class="product-media">
+                  <a class="product-image" href="product.html" tabindex="-1" aria-hidden="true">
+                    <img class="img-main" src="assets/images/p06.png" alt="" width="800" height="800">
+                    <img class="img-hover" src="assets/images/p06-alt.png" alt="" width="800" height="800" loading="lazy">
+                  </a>
+                  <div class="product-badges"><span class="badge-tag badge-new">New</span></div>
+                  <div class="product-tools">
+                    <button class="tool-btn" type="button" data-wishlist-toggle aria-pressed="false" aria-label="Save Novix Canvas 11 Tablet to wishlist"><i class="bi bi-heart" aria-hidden="true"></i></button>
+                    <button class="tool-btn" type="button" data-quick-view aria-label="Quick view: Novix Canvas 11 Tablet"><i class="bi bi-eye" aria-hidden="true"></i></button>
+                    <button class="tool-btn" type="button" data-compare-toggle aria-pressed="false" aria-label="Compare Novix Canvas 11 Tablet"><i class="bi bi-arrow-left-right" aria-hidden="true"></i></button>
+                  </div>
+                  <button class="product-add" type="button" data-add-to-cart><i class="bi bi-bag-plus" aria-hidden="true"></i> Add to cart</button>
+                </div>
+                <div class="product-body">
+                  <p class="product-cat">Novix</p>
+                  <h3 class="product-title"><a href="product.html">Novix Canvas 11 Tablet</a></h3>
+                  <div class="rating rating-sm"><span class="stars" role="img" aria-label="Rated 4.6 out of 5"><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-half" aria-hidden="true"></i></span> <span class="rating-count">(154)</span></div>
+                  <div class="product-price"><span class="price">$649</span></div>
+                  <ul class="product-swatches" aria-label="Colors"><li><button class="swatch is-active" type="button" style="--swatch: #d3d7dd" data-swatch-image="assets/images/p06.png" data-swatch-name="Silver" aria-pressed="true" aria-label="Silver"></button></li><li><button class="swatch" type="button" style="--swatch: #9fc4e8" data-swatch-image="assets/images/p06-blue.png" data-swatch-name="Glacier blue" aria-pressed="false" aria-label="Glacier blue"></button></li></ul>
+                  <p class="product-specs">11&quot; 120 Hz &middot; 256 GB &middot; Pen</p>
+                  <p class="product-desc">A light tablet for notes, drawing and films, with a pen that clips on and charges by magnet.</p>
+                </div>
+              </article>
+            </div>
+            <div class="col" data-shop-item data-category="audio" data-brand="arcwave" data-offer="sale free-delivery" data-colors="black sand mint" data-price="299" data-rating="4.9" data-stock="1" data-added="12" data-popularity="512" data-search="arcwave studio anc headphones headphones &amp; audio arcwave noise cancelling &middot; 40 h battery calm, rich sound with smart noise cancelling and soft cushions you can wear all day. midnight black sand mint">
+              <article class="product-card" data-product-id="arcwave-studio-anc" data-name="Arcwave Studio ANC Headphones" data-price="299" data-image="assets/images/p07.png" data-url="product.html" data-variant="Midnight black">
+                <div class="product-media">
+                  <a class="product-image" href="product.html" tabindex="-1" aria-hidden="true">
+                    <img class="img-main" src="assets/images/p07.png" alt="" width="800" height="800" loading="lazy">
+                    <img class="img-hover" src="assets/images/p07-alt.png" alt="" width="800" height="800" loading="lazy">
+                  </a>
+                  <div class="product-badges"><span class="badge-tag badge-sale">-14%</span></div>
+                  <div class="product-tools">
+                    <button class="tool-btn" type="button" data-wishlist-toggle aria-pressed="false" aria-label="Save Arcwave Studio ANC Headphones to wishlist"><i class="bi bi-heart" aria-hidden="true"></i></button>
+                    <button class="tool-btn" type="button" data-quick-view aria-label="Quick view: Arcwave Studio ANC Headphones"><i class="bi bi-eye" aria-hidden="true"></i></button>
+                    <button class="tool-btn" type="button" data-compare-toggle aria-pressed="false" aria-label="Compare Arcwave Studio ANC Headphones"><i class="bi bi-arrow-left-right" aria-hidden="true"></i></button>
+                  </div>
+                  <button class="product-add" type="button" data-add-to-cart><i class="bi bi-bag-plus" aria-hidden="true"></i> Add to cart</button>
+                </div>
+                <div class="product-body">
+                  <p class="product-cat">Arcwave</p>
+                  <h3 class="product-title"><a href="product.html">Arcwave Studio ANC Headphones</a></h3>
+                  <div class="rating rating-sm"><span class="stars" role="img" aria-label="Rated 4.9 out of 5"><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-half" aria-hidden="true"></i></span> <span class="rating-count">(512)</span></div>
+                  <div class="product-price"><span class="price">$299</span> <del><span class="visually-hidden">Was </span>$349</del></div>
+                  <ul class="product-swatches" aria-label="Colors"><li><button class="swatch is-active" type="button" style="--swatch: #22252b" data-swatch-image="assets/images/p07.png" data-swatch-name="Midnight black" aria-pressed="true" aria-label="Midnight black"></button></li><li><button class="swatch" type="button" style="--swatch: #dccdb4" data-swatch-image="assets/images/p07-sand.png" data-swatch-name="Sand" aria-pressed="false" aria-label="Sand"></button></li><li><button class="swatch" type="button" style="--swatch: #b9e2cf" data-swatch-image="assets/images/p07-mint.png" data-swatch-name="Mint" aria-pressed="false" aria-label="Mint"></button></li></ul>
+                  <p class="product-specs">Noise cancelling &middot; 40 h battery</p>
+                  <p class="product-desc">Calm, rich sound with smart noise cancelling and soft cushions you can wear all day.</p>
+                </div>
+              </article>
+            </div>
+            <div class="col" data-shop-item data-category="audio" data-brand="pulse" data-offer="free-delivery" data-colors="white black" data-price="179" data-rating="4.7" data-stock="1" data-added="10" data-popularity="689" data-search="pulse buds pro headphones &amp; audio pulse anc &middot; spatial audio &middot; ipx5 tiny earbuds with real noise cancelling, spatial audio and a pocket-sized charging case. cloud white midnight black">
+              <article class="product-card" data-product-id="pulse-buds-pro" data-name="Pulse Buds Pro" data-price="179" data-image="assets/images/p08.png" data-url="product.html" data-variant="Cloud white">
+                <div class="product-media">
+                  <a class="product-image" href="product.html" tabindex="-1" aria-hidden="true">
+                    <img class="img-main" src="assets/images/p08.png" alt="" width="800" height="800" loading="lazy">
+                    <img class="img-hover" src="assets/images/p08-alt.png" alt="" width="800" height="800" loading="lazy">
+                  </a>
+                  <div class="product-badges"><span class="badge-tag badge-best">Bestseller</span></div>
+                  <div class="product-tools">
+                    <button class="tool-btn" type="button" data-wishlist-toggle aria-pressed="false" aria-label="Save Pulse Buds Pro to wishlist"><i class="bi bi-heart" aria-hidden="true"></i></button>
+                    <button class="tool-btn" type="button" data-quick-view aria-label="Quick view: Pulse Buds Pro"><i class="bi bi-eye" aria-hidden="true"></i></button>
+                    <button class="tool-btn" type="button" data-compare-toggle aria-pressed="false" aria-label="Compare Pulse Buds Pro"><i class="bi bi-arrow-left-right" aria-hidden="true"></i></button>
+                  </div>
+                  <button class="product-add" type="button" data-add-to-cart><i class="bi bi-bag-plus" aria-hidden="true"></i> Add to cart</button>
+                </div>
+                <div class="product-body">
+                  <p class="product-cat">Pulse</p>
+                  <h3 class="product-title"><a href="product.html">Pulse Buds Pro</a></h3>
+                  <div class="rating rating-sm"><span class="stars" role="img" aria-label="Rated 4.7 out of 5"><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-half" aria-hidden="true"></i></span> <span class="rating-count">(689)</span></div>
+                  <div class="product-price"><span class="price">$179</span></div>
+                  <ul class="product-swatches" aria-label="Colors"><li><button class="swatch is-active" type="button" style="--swatch: #f1f2f4" data-swatch-image="assets/images/p08.png" data-swatch-name="Cloud white" aria-pressed="true" aria-label="Cloud white"></button></li><li><button class="swatch" type="button" style="--swatch: #22252b" data-swatch-image="assets/images/p08-black.png" data-swatch-name="Midnight black" aria-pressed="false" aria-label="Midnight black"></button></li></ul>
+                  <p class="product-specs">ANC &middot; Spatial audio &middot; IPX5</p>
+                  <p class="product-desc">Tiny earbuds with real noise cancelling, spatial audio and a pocket-sized charging case.</p>
+                </div>
+              </article>
+            </div>
+            <div class="col" data-shop-item data-category="audio" data-brand="orbit" data-offer="free-delivery" data-colors="coral ocean black" data-price="129" data-rating="4.5" data-stock="1" data-added="8" data-popularity="233" data-search="orbit wave 360 speaker headphones &amp; audio orbit 360&deg; sound &middot; 24 h &middot; waterproof a rugged speaker that fills the room in every direction and floats in the pool. coral ocean midnight black">
+              <article class="product-card" data-product-id="orbit-wave-360" data-name="Orbit Wave 360 Speaker" data-price="129" data-image="assets/images/p09.png" data-url="product.html" data-variant="Coral">
+                <div class="product-media">
+                  <a class="product-image" href="product.html" tabindex="-1" aria-hidden="true">
+                    <img class="img-main" src="assets/images/p09.png" alt="" width="800" height="800" loading="lazy">
+                    <img class="img-hover" src="assets/images/p09-alt.png" alt="" width="800" height="800" loading="lazy">
+                  </a>
+                  <div class="product-badges"></div>
+                  <div class="product-tools">
+                    <button class="tool-btn" type="button" data-wishlist-toggle aria-pressed="false" aria-label="Save Orbit Wave 360 Speaker to wishlist"><i class="bi bi-heart" aria-hidden="true"></i></button>
+                    <button class="tool-btn" type="button" data-quick-view aria-label="Quick view: Orbit Wave 360 Speaker"><i class="bi bi-eye" aria-hidden="true"></i></button>
+                    <button class="tool-btn" type="button" data-compare-toggle aria-pressed="false" aria-label="Compare Orbit Wave 360 Speaker"><i class="bi bi-arrow-left-right" aria-hidden="true"></i></button>
+                  </div>
+                  <button class="product-add" type="button" data-add-to-cart><i class="bi bi-bag-plus" aria-hidden="true"></i> Add to cart</button>
+                </div>
+                <div class="product-body">
+                  <p class="product-cat">Orbit</p>
+                  <h3 class="product-title"><a href="product.html">Orbit Wave 360 Speaker</a></h3>
+                  <div class="rating rating-sm"><span class="stars" role="img" aria-label="Rated 4.5 out of 5"><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-half" aria-hidden="true"></i></span> <span class="rating-count">(233)</span></div>
+                  <div class="product-price"><span class="price">$129</span></div>
+                  <ul class="product-swatches" aria-label="Colors"><li><button class="swatch is-active" type="button" style="--swatch: #ef8a73" data-swatch-image="assets/images/p09.png" data-swatch-name="Coral" aria-pressed="true" aria-label="Coral"></button></li><li><button class="swatch" type="button" style="--swatch: #2f6f9f" data-swatch-image="assets/images/p09-ocean.png" data-swatch-name="Ocean" aria-pressed="false" aria-label="Ocean"></button></li><li><button class="swatch" type="button" style="--swatch: #22252b" data-swatch-image="assets/images/p09-black.png" data-swatch-name="Midnight black" aria-pressed="false" aria-label="Midnight black"></button></li></ul>
+                  <p class="product-specs">360&deg; sound &middot; 24 h &middot; Waterproof</p>
+                  <p class="product-desc">A rugged speaker that fills the room in every direction and floats in the pool.</p>
+                </div>
+              </article>
+            </div>
+            <div class="col" data-shop-item data-category="wearables" data-brand="novix" data-offer="free-delivery" data-colors="black silver rose" data-price="349" data-rating="4.7" data-stock="1" data-added="15" data-popularity="301" data-search="novix chrono 6 smartwatch smartwatches novix amoled &middot; gps &middot; ecg track workouts, sleep and heart health on a bright always-on screen with a two-day battery. midnight black silver rose">
+              <article class="product-card" data-product-id="novix-chrono-6" data-name="Novix Chrono 6 Smartwatch" data-price="349" data-image="assets/images/p10.png" data-url="product.html" data-variant="Midnight black">
+                <div class="product-media">
+                  <a class="product-image" href="product.html" tabindex="-1" aria-hidden="true">
+                    <img class="img-main" src="assets/images/p10.png" alt="" width="800" height="800" loading="lazy">
+                    <img class="img-hover" src="assets/images/p10-alt.png" alt="" width="800" height="800" loading="lazy">
+                  </a>
+                  <div class="product-badges"><span class="badge-tag badge-best">Bestseller</span></div>
+                  <div class="product-tools">
+                    <button class="tool-btn" type="button" data-wishlist-toggle aria-pressed="false" aria-label="Save Novix Chrono 6 Smartwatch to wishlist"><i class="bi bi-heart" aria-hidden="true"></i></button>
+                    <button class="tool-btn" type="button" data-quick-view aria-label="Quick view: Novix Chrono 6 Smartwatch"><i class="bi bi-eye" aria-hidden="true"></i></button>
+                    <button class="tool-btn" type="button" data-compare-toggle aria-pressed="false" aria-label="Compare Novix Chrono 6 Smartwatch"><i class="bi bi-arrow-left-right" aria-hidden="true"></i></button>
+                  </div>
+                  <button class="product-add" type="button" data-add-to-cart><i class="bi bi-bag-plus" aria-hidden="true"></i> Add to cart</button>
+                </div>
+                <div class="product-body">
+                  <p class="product-cat">Novix</p>
+                  <h3 class="product-title"><a href="product.html">Novix Chrono 6 Smartwatch</a></h3>
+                  <div class="rating rating-sm"><span class="stars" role="img" aria-label="Rated 4.7 out of 5"><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-half" aria-hidden="true"></i></span> <span class="rating-count">(301)</span></div>
+                  <div class="product-price"><span class="price">$349</span></div>
+                  <ul class="product-swatches" aria-label="Colors"><li><button class="swatch is-active" type="button" style="--swatch: #22252b" data-swatch-image="assets/images/p10.png" data-swatch-name="Midnight black" aria-pressed="true" aria-label="Midnight black"></button></li><li><button class="swatch" type="button" style="--swatch: #d3d7dd" data-swatch-image="assets/images/p10-silver.png" data-swatch-name="Silver" aria-pressed="false" aria-label="Silver"></button></li><li><button class="swatch" type="button" style="--swatch: #e8b9b6" data-swatch-image="assets/images/p10-rose.png" data-swatch-name="Rose" aria-pressed="false" aria-label="Rose"></button></li></ul>
+                  <p class="product-specs">AMOLED &middot; GPS &middot; ECG</p>
+                  <p class="product-desc">Track workouts, sleep and heart health on a bright always-on screen with a two-day battery.</p>
+                </div>
+              </article>
+            </div>
+            <div class="col" data-shop-item data-category="wearables" data-brand="zentro" data-offer="sale" data-colors="black mint coral" data-price="79" data-rating="4.4" data-stock="1" data-added="6" data-popularity="410" data-search="zentro fit band 3 smartwatches zentro heart rate &middot; 14-day battery a slim fitness band that counts steps, sleep and heart rate for two full weeks per charge. midnight black mint coral">
+              <article class="product-card" data-product-id="zentro-fit-band-3" data-name="Zentro Fit Band 3" data-price="79" data-image="assets/images/p11.png" data-url="product.html" data-variant="Midnight black">
+                <div class="product-media">
+                  <a class="product-image" href="product.html" tabindex="-1" aria-hidden="true">
+                    <img class="img-main" src="assets/images/p11.png" alt="" width="800" height="800" loading="lazy">
+                    <img class="img-hover" src="assets/images/p11-alt.png" alt="" width="800" height="800" loading="lazy">
+                  </a>
+                  <div class="product-badges"><span class="badge-tag badge-sale">-20%</span></div>
+                  <div class="product-tools">
+                    <button class="tool-btn" type="button" data-wishlist-toggle aria-pressed="false" aria-label="Save Zentro Fit Band 3 to wishlist"><i class="bi bi-heart" aria-hidden="true"></i></button>
+                    <button class="tool-btn" type="button" data-quick-view aria-label="Quick view: Zentro Fit Band 3"><i class="bi bi-eye" aria-hidden="true"></i></button>
+                    <button class="tool-btn" type="button" data-compare-toggle aria-pressed="false" aria-label="Compare Zentro Fit Band 3"><i class="bi bi-arrow-left-right" aria-hidden="true"></i></button>
+                  </div>
+                  <button class="product-add" type="button" data-add-to-cart><i class="bi bi-bag-plus" aria-hidden="true"></i> Add to cart</button>
+                </div>
+                <div class="product-body">
+                  <p class="product-cat">Zentro</p>
+                  <h3 class="product-title"><a href="product.html">Zentro Fit Band 3</a></h3>
+                  <div class="rating rating-sm"><span class="stars" role="img" aria-label="Rated 4.4 out of 5"><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star" aria-hidden="true"></i></span> <span class="rating-count">(410)</span></div>
+                  <div class="product-price"><span class="price">$79</span> <del><span class="visually-hidden">Was </span>$99</del></div>
+                  <ul class="product-swatches" aria-label="Colors"><li><button class="swatch is-active" type="button" style="--swatch: #22252b" data-swatch-image="assets/images/p11.png" data-swatch-name="Midnight black" aria-pressed="true" aria-label="Midnight black"></button></li><li><button class="swatch" type="button" style="--swatch: #b9e2cf" data-swatch-image="assets/images/p11-mint.png" data-swatch-name="Mint" aria-pressed="false" aria-label="Mint"></button></li><li><button class="swatch" type="button" style="--swatch: #ef8a73" data-swatch-image="assets/images/p11-coral.png" data-swatch-name="Coral" aria-pressed="false" aria-label="Coral"></button></li></ul>
+                  <p class="product-specs">Heart rate &middot; 14-day battery</p>
+                  <p class="product-desc">A slim fitness band that counts steps, sleep and heart rate for two full weeks per charge.</p>
+                </div>
+              </article>
+            </div>
+            <div class="col" data-shop-item data-category="wearables" data-brand="kestrel" data-offer="new free-delivery" data-colors="graphite sand" data-price="449" data-rating="4.8" data-stock="1" data-added="24" data-popularity="77" data-search="kestrel trail gps watch smartwatches kestrel dual-band gps &middot; solar &middot; maps a tough gps watch with offline maps, a solar-boosted battery and a sapphire screen. graphite sand">
+              <article class="product-card" data-product-id="kestrel-trail-gps" data-name="Kestrel Trail GPS Watch" data-price="449" data-image="assets/images/p12.png" data-url="product.html" data-variant="Graphite">
+                <div class="product-media">
+                  <a class="product-image" href="product.html" tabindex="-1" aria-hidden="true">
+                    <img class="img-main" src="assets/images/p12.png" alt="" width="800" height="800" loading="lazy">
+                    <img class="img-hover" src="assets/images/p12-alt.png" alt="" width="800" height="800" loading="lazy">
+                  </a>
+                  <div class="product-badges"><span class="badge-tag badge-new">New</span></div>
+                  <div class="product-tools">
+                    <button class="tool-btn" type="button" data-wishlist-toggle aria-pressed="false" aria-label="Save Kestrel Trail GPS Watch to wishlist"><i class="bi bi-heart" aria-hidden="true"></i></button>
+                    <button class="tool-btn" type="button" data-quick-view aria-label="Quick view: Kestrel Trail GPS Watch"><i class="bi bi-eye" aria-hidden="true"></i></button>
+                    <button class="tool-btn" type="button" data-compare-toggle aria-pressed="false" aria-label="Compare Kestrel Trail GPS Watch"><i class="bi bi-arrow-left-right" aria-hidden="true"></i></button>
+                  </div>
+                  <button class="product-add" type="button" data-add-to-cart><i class="bi bi-bag-plus" aria-hidden="true"></i> Add to cart</button>
+                </div>
+                <div class="product-body">
+                  <p class="product-cat">Kestrel</p>
+                  <h3 class="product-title"><a href="product.html">Kestrel Trail GPS Watch</a></h3>
+                  <div class="rating rating-sm"><span class="stars" role="img" aria-label="Rated 4.8 out of 5"><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-half" aria-hidden="true"></i></span> <span class="rating-count">(77)</span></div>
+                  <div class="product-price"><span class="price">$449</span></div>
+                  <ul class="product-swatches" aria-label="Colors"><li><button class="swatch is-active" type="button" style="--swatch: #55595f" data-swatch-image="assets/images/p12.png" data-swatch-name="Graphite" aria-pressed="true" aria-label="Graphite"></button></li><li><button class="swatch" type="button" style="--swatch: #dccdb4" data-swatch-image="assets/images/p12-sand.png" data-swatch-name="Sand" aria-pressed="false" aria-label="Sand"></button></li></ul>
+                  <p class="product-specs">Dual-band GPS &middot; Solar &middot; Maps</p>
+                  <p class="product-desc">A tough GPS watch with offline maps, a solar-boosted battery and a sapphire screen.</p>
+                </div>
+              </article>
+            </div>
+            <div class="col" data-shop-item data-category="cameras" data-brand="lumio" data-offer="free-delivery" data-colors="black silver" data-price="1299" data-rating="4.9" data-stock="1" data-added="13" data-popularity="118" data-search="lumio mirra m5 mirrorless camera cameras &amp; drones lumio 26 mp &middot; 4k 60p &middot; kit lens a compact mirrorless camera with fast focus that follows eyes, and sharp 4k video. midnight black silver">
+              <article class="product-card" data-product-id="lumio-mirra-m5" data-name="Lumio Mirra M5 Mirrorless Camera" data-price="1299" data-image="assets/images/p13.png" data-url="product.html" data-variant="Midnight black">
+                <div class="product-media">
+                  <a class="product-image" href="product.html" tabindex="-1" aria-hidden="true">
+                    <img class="img-main" src="assets/images/p13.png" alt="" width="800" height="800" loading="lazy">
+                    <img class="img-hover" src="assets/images/p13-alt.png" alt="" width="800" height="800" loading="lazy">
+                  </a>
+                  <div class="product-badges"><span class="badge-tag badge-best">Bestseller</span></div>
+                  <div class="product-tools">
+                    <button class="tool-btn" type="button" data-wishlist-toggle aria-pressed="false" aria-label="Save Lumio Mirra M5 Mirrorless Camera to wishlist"><i class="bi bi-heart" aria-hidden="true"></i></button>
+                    <button class="tool-btn" type="button" data-quick-view aria-label="Quick view: Lumio Mirra M5 Mirrorless Camera"><i class="bi bi-eye" aria-hidden="true"></i></button>
+                    <button class="tool-btn" type="button" data-compare-toggle aria-pressed="false" aria-label="Compare Lumio Mirra M5 Mirrorless Camera"><i class="bi bi-arrow-left-right" aria-hidden="true"></i></button>
+                  </div>
+                  <button class="product-add" type="button" data-add-to-cart><i class="bi bi-bag-plus" aria-hidden="true"></i> Add to cart</button>
+                </div>
+                <div class="product-body">
+                  <p class="product-cat">Lumio</p>
+                  <h3 class="product-title"><a href="product.html">Lumio Mirra M5 Mirrorless Camera</a></h3>
+                  <div class="rating rating-sm"><span class="stars" role="img" aria-label="Rated 4.9 out of 5"><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-half" aria-hidden="true"></i></span> <span class="rating-count">(118)</span></div>
+                  <div class="product-price"><span class="price">$1,299</span></div>
+                  <ul class="product-swatches" aria-label="Colors"><li><button class="swatch is-active" type="button" style="--swatch: #22252b" data-swatch-image="assets/images/p13.png" data-swatch-name="Midnight black" aria-pressed="true" aria-label="Midnight black"></button></li><li><button class="swatch" type="button" style="--swatch: #d3d7dd" data-swatch-image="assets/images/p13-silver.png" data-swatch-name="Silver" aria-pressed="false" aria-label="Silver"></button></li></ul>
+                  <p class="product-specs">26 MP &middot; 4K 60p &middot; Kit lens</p>
+                  <p class="product-desc">A compact mirrorless camera with fast focus that follows eyes, and sharp 4K video.</p>
+                </div>
+              </article>
+            </div>
+            <div class="col" data-shop-item data-category="cameras" data-brand="orbit" data-offer="new free-delivery" data-colors="graphite" data-price="899" data-rating="4.7" data-stock="1" data-added="20" data-popularity="64" data-search="orbit skylark 4 drone cameras &amp; drones orbit 4k hdr &middot; 46 min flight &middot; 3-axis a foldable drone with a 4k hdr camera, obstacle sensors and up to 46 minutes in the air. graphite">
+              <article class="product-card" data-product-id="orbit-skylark-4" data-name="Orbit Skylark 4 Drone" data-price="899" data-image="assets/images/p14.png" data-url="product.html" data-variant="Graphite">
+                <div class="product-media">
+                  <a class="product-image" href="product.html" tabindex="-1" aria-hidden="true">
+                    <img class="img-main" src="assets/images/p14.png" alt="" width="800" height="800" loading="lazy">
+                    <img class="img-hover" src="assets/images/p14-alt.png" alt="" width="800" height="800" loading="lazy">
+                  </a>
+                  <div class="product-badges"><span class="badge-tag badge-new">New</span></div>
+                  <div class="product-tools">
+                    <button class="tool-btn" type="button" data-wishlist-toggle aria-pressed="false" aria-label="Save Orbit Skylark 4 Drone to wishlist"><i class="bi bi-heart" aria-hidden="true"></i></button>
+                    <button class="tool-btn" type="button" data-quick-view aria-label="Quick view: Orbit Skylark 4 Drone"><i class="bi bi-eye" aria-hidden="true"></i></button>
+                    <button class="tool-btn" type="button" data-compare-toggle aria-pressed="false" aria-label="Compare Orbit Skylark 4 Drone"><i class="bi bi-arrow-left-right" aria-hidden="true"></i></button>
+                  </div>
+                  <button class="product-add" type="button" data-add-to-cart><i class="bi bi-bag-plus" aria-hidden="true"></i> Add to cart</button>
+                </div>
+                <div class="product-body">
+                  <p class="product-cat">Orbit</p>
+                  <h3 class="product-title"><a href="product.html">Orbit Skylark 4 Drone</a></h3>
+                  <div class="rating rating-sm"><span class="stars" role="img" aria-label="Rated 4.7 out of 5"><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-half" aria-hidden="true"></i></span> <span class="rating-count">(64)</span></div>
+                  <div class="product-price"><span class="price">$899</span></div>
+                  <ul class="product-swatches" aria-label="Colors"><li><button class="swatch is-active" type="button" style="--swatch: #55595f" data-swatch-image="assets/images/p14.png" data-swatch-name="Graphite" aria-pressed="true" aria-label="Graphite"></button></li></ul>
+                  <p class="product-specs">4K HDR &middot; 46 min flight &middot; 3-axis</p>
+                  <p class="product-desc">A foldable drone with a 4K HDR camera, obstacle sensors and up to 46 minutes in the air.</p>
+                </div>
+              </article>
+            </div>
+            <div class="col" data-shop-item data-category="cameras" data-brand="helix" data-offer="free-delivery" data-colors="black" data-price="349" data-rating="4.5" data-stock="0" data-added="9" data-popularity="92" data-search="helix rush 5 action camera cameras &amp; drones helix 5.3k &middot; waterproof 10 m a tiny, tough camera for every adventure, with steady 5.3k video and voice control. midnight black">
+              <article class="product-card" data-product-id="helix-rush-5" data-name="Helix Rush 5 Action Camera" data-price="349" data-image="assets/images/p15.png" data-url="product.html" data-variant="Midnight black">
+                <div class="product-media">
+                  <a class="product-image" href="product.html" tabindex="-1" aria-hidden="true">
+                    <img class="img-main" src="assets/images/p15.png" alt="" width="800" height="800" loading="lazy">
+                    <img class="img-hover" src="assets/images/p15-alt.png" alt="" width="800" height="800" loading="lazy">
+                  </a>
+                  <div class="product-badges"><span class="badge-tag badge-soldout">Sold out</span></div>
+                  <div class="product-tools">
+                    <button class="tool-btn" type="button" data-wishlist-toggle aria-pressed="false" aria-label="Save Helix Rush 5 Action Camera to wishlist"><i class="bi bi-heart" aria-hidden="true"></i></button>
+                    <button class="tool-btn" type="button" data-quick-view aria-label="Quick view: Helix Rush 5 Action Camera"><i class="bi bi-eye" aria-hidden="true"></i></button>
+                    <button class="tool-btn" type="button" data-compare-toggle aria-pressed="false" aria-label="Compare Helix Rush 5 Action Camera"><i class="bi bi-arrow-left-right" aria-hidden="true"></i></button>
+                  </div>
+                  <span class="product-add is-disabled">Sold out</span>
+                </div>
+                <div class="product-body">
+                  <p class="product-cat">Helix</p>
+                  <h3 class="product-title"><a href="product.html">Helix Rush 5 Action Camera</a></h3>
+                  <div class="rating rating-sm"><span class="stars" role="img" aria-label="Rated 4.5 out of 5"><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-half" aria-hidden="true"></i></span> <span class="rating-count">(92)</span></div>
+                  <div class="product-price"><span class="price">$349</span></div>
+                  <ul class="product-swatches" aria-label="Colors"><li><button class="swatch is-active" type="button" style="--swatch: #22252b" data-swatch-image="assets/images/p15.png" data-swatch-name="Midnight black" aria-pressed="true" aria-label="Midnight black"></button></li></ul>
+                  <p class="product-specs">5.3K &middot; Waterproof 10 m</p>
+                  <p class="product-desc">A tiny, tough camera for every adventure, with steady 5.3K video and voice control.</p>
+                </div>
+              </article>
+            </div>
+            <div class="col" data-shop-item data-category="displays" data-brand="lumio" data-offer="sale free-delivery" data-colors="black" data-price="1799" data-rating="4.8" data-stock="1" data-added="11" data-popularity="143" data-search="lumio cinema 65&quot; oled tv tv &amp; monitors lumio 65&quot; 4k oled &middot; 120 hz &middot; dolby vision deep blacks, rich colour and smooth motion for films, sport and games on a slim oled panel. midnight black">
+              <article class="product-card" data-product-id="lumio-cinema-65" data-name="Lumio Cinema 65&quot; OLED TV" data-price="1799" data-image="assets/images/p16.png" data-url="product.html" data-variant="Midnight black">
+                <div class="product-media">
+                  <a class="product-image" href="product.html" tabindex="-1" aria-hidden="true">
+                    <img class="img-main" src="assets/images/p16.png" alt="" width="800" height="800" loading="lazy">
+                    <img class="img-hover" src="assets/images/p16-alt.png" alt="" width="800" height="800" loading="lazy">
+                  </a>
+                  <div class="product-badges"><span class="badge-tag badge-sale">-18%</span></div>
+                  <div class="product-tools">
+                    <button class="tool-btn" type="button" data-wishlist-toggle aria-pressed="false" aria-label="Save Lumio Cinema 65&quot; OLED TV to wishlist"><i class="bi bi-heart" aria-hidden="true"></i></button>
+                    <button class="tool-btn" type="button" data-quick-view aria-label="Quick view: Lumio Cinema 65&quot; OLED TV"><i class="bi bi-eye" aria-hidden="true"></i></button>
+                    <button class="tool-btn" type="button" data-compare-toggle aria-pressed="false" aria-label="Compare Lumio Cinema 65&quot; OLED TV"><i class="bi bi-arrow-left-right" aria-hidden="true"></i></button>
+                  </div>
+                  <button class="product-add" type="button" data-add-to-cart><i class="bi bi-bag-plus" aria-hidden="true"></i> Add to cart</button>
+                </div>
+                <div class="product-body">
+                  <p class="product-cat">Lumio</p>
+                  <h3 class="product-title"><a href="product.html">Lumio Cinema 65&quot; OLED TV</a></h3>
+                  <div class="rating rating-sm"><span class="stars" role="img" aria-label="Rated 4.8 out of 5"><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-half" aria-hidden="true"></i></span> <span class="rating-count">(143)</span></div>
+                  <div class="product-price"><span class="price">$1,799</span> <del><span class="visually-hidden">Was </span>$2,199</del></div>
+                  <ul class="product-swatches" aria-label="Colors"><li><button class="swatch is-active" type="button" style="--swatch: #22252b" data-swatch-image="assets/images/p16.png" data-swatch-name="Midnight black" aria-pressed="true" aria-label="Midnight black"></button></li></ul>
+                  <p class="product-specs">65&quot; 4K OLED &middot; 120 Hz &middot; Dolby Vision</p>
+                  <p class="product-desc">Deep blacks, rich colour and smooth motion for films, sport and games on a slim OLED panel.</p>
+                </div>
+              </article>
+            </div>
+            <div class="col" data-shop-item data-category="displays" data-brand="helix" data-offer="free-delivery" data-colors="silver black" data-price="449" data-rating="4.6" data-stock="1" data-added="7" data-popularity="88" data-search="helix view 27&quot; 4k monitor tv &amp; monitors helix 27&quot; 4k ips &middot; usb-c 90 w a sharp 4k screen with true colour and one usb-c cable that charges your laptop too. silver midnight black">
+              <article class="product-card" data-product-id="helix-view-27" data-name="Helix View 27&quot; 4K Monitor" data-price="449" data-image="assets/images/p17.png" data-url="product.html" data-variant="Silver">
+                <div class="product-media">
+                  <a class="product-image" href="product.html" tabindex="-1" aria-hidden="true">
+                    <img class="img-main" src="assets/images/p17.png" alt="" width="800" height="800" loading="lazy">
+                    <img class="img-hover" src="assets/images/p17-alt.png" alt="" width="800" height="800" loading="lazy">
+                  </a>
+                  <div class="product-badges"></div>
+                  <div class="product-tools">
+                    <button class="tool-btn" type="button" data-wishlist-toggle aria-pressed="false" aria-label="Save Helix View 27&quot; 4K Monitor to wishlist"><i class="bi bi-heart" aria-hidden="true"></i></button>
+                    <button class="tool-btn" type="button" data-quick-view aria-label="Quick view: Helix View 27&quot; 4K Monitor"><i class="bi bi-eye" aria-hidden="true"></i></button>
+                    <button class="tool-btn" type="button" data-compare-toggle aria-pressed="false" aria-label="Compare Helix View 27&quot; 4K Monitor"><i class="bi bi-arrow-left-right" aria-hidden="true"></i></button>
+                  </div>
+                  <button class="product-add" type="button" data-add-to-cart><i class="bi bi-bag-plus" aria-hidden="true"></i> Add to cart</button>
+                </div>
+                <div class="product-body">
+                  <p class="product-cat">Helix</p>
+                  <h3 class="product-title"><a href="product.html">Helix View 27&quot; 4K Monitor</a></h3>
+                  <div class="rating rating-sm"><span class="stars" role="img" aria-label="Rated 4.6 out of 5"><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-half" aria-hidden="true"></i></span> <span class="rating-count">(88)</span></div>
+                  <div class="product-price"><span class="price">$449</span></div>
+                  <ul class="product-swatches" aria-label="Colors"><li><button class="swatch is-active" type="button" style="--swatch: #d3d7dd" data-swatch-image="assets/images/p17.png" data-swatch-name="Silver" aria-pressed="true" aria-label="Silver"></button></li><li><button class="swatch" type="button" style="--swatch: #22252b" data-swatch-image="assets/images/p17-black.png" data-swatch-name="Midnight black" aria-pressed="false" aria-label="Midnight black"></button></li></ul>
+                  <p class="product-specs">27&quot; 4K IPS &middot; USB-C 90 W</p>
+                  <p class="product-desc">A sharp 4K screen with true colour and one USB-C cable that charges your laptop too.</p>
+                </div>
+              </article>
+            </div>
+            <div class="col" data-shop-item data-category="displays" data-brand="kestrel" data-offer="new free-delivery" data-colors="black" data-price="699" data-rating="4.7" data-stock="1" data-added="19" data-popularity="59" data-search="kestrel curve 34&quot; gaming monitor tv &amp; monitors kestrel 34&quot; uwqhd &middot; 175 hz &middot; 1 ms an ultra-wide curved screen with fast refresh and low lag for smooth, immersive games. midnight black">
+              <article class="product-card" data-product-id="kestrel-curve-34" data-name="Kestrel Curve 34&quot; Gaming Monitor" data-price="699" data-image="assets/images/p18.png" data-url="product.html" data-variant="Midnight black">
+                <div class="product-media">
+                  <a class="product-image" href="product.html" tabindex="-1" aria-hidden="true">
+                    <img class="img-main" src="assets/images/p18.png" alt="" width="800" height="800" loading="lazy">
+                    <img class="img-hover" src="assets/images/p18-alt.png" alt="" width="800" height="800" loading="lazy">
+                  </a>
+                  <div class="product-badges"><span class="badge-tag badge-new">New</span></div>
+                  <div class="product-tools">
+                    <button class="tool-btn" type="button" data-wishlist-toggle aria-pressed="false" aria-label="Save Kestrel Curve 34&quot; Gaming Monitor to wishlist"><i class="bi bi-heart" aria-hidden="true"></i></button>
+                    <button class="tool-btn" type="button" data-quick-view aria-label="Quick view: Kestrel Curve 34&quot; Gaming Monitor"><i class="bi bi-eye" aria-hidden="true"></i></button>
+                    <button class="tool-btn" type="button" data-compare-toggle aria-pressed="false" aria-label="Compare Kestrel Curve 34&quot; Gaming Monitor"><i class="bi bi-arrow-left-right" aria-hidden="true"></i></button>
+                  </div>
+                  <button class="product-add" type="button" data-add-to-cart><i class="bi bi-bag-plus" aria-hidden="true"></i> Add to cart</button>
+                </div>
+                <div class="product-body">
+                  <p class="product-cat">Kestrel</p>
+                  <h3 class="product-title"><a href="product.html">Kestrel Curve 34&quot; Gaming Monitor</a></h3>
+                  <div class="rating rating-sm"><span class="stars" role="img" aria-label="Rated 4.7 out of 5"><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-half" aria-hidden="true"></i></span> <span class="rating-count">(59)</span></div>
+                  <div class="product-price"><span class="price">$699</span></div>
+                  <ul class="product-swatches" aria-label="Colors"><li><button class="swatch is-active" type="button" style="--swatch: #22252b" data-swatch-image="assets/images/p18.png" data-swatch-name="Midnight black" aria-pressed="true" aria-label="Midnight black"></button></li></ul>
+                  <p class="product-specs">34&quot; UWQHD &middot; 175 Hz &middot; 1 ms</p>
+                  <p class="product-desc">An ultra-wide curved screen with fast refresh and low lag for smooth, immersive games.</p>
+                </div>
+              </article>
+            </div>
+            <div class="col" data-shop-item data-category="gaming" data-brand="zentro" data-offer="free-delivery" data-colors="white black" data-price="499" data-rating="4.9" data-stock="1" data-added="17" data-popularity="820" data-search="zentro play x console gaming zentro 4k 120 fps &middot; 1 tb ssd fast loading, 4k games at up to 120 fps and a library of hundreds of titles. cloud white midnight black">
+              <article class="product-card" data-product-id="zentro-play-x" data-name="Zentro Play X Console" data-price="499" data-image="assets/images/p19.png" data-url="product.html" data-variant="Cloud white">
+                <div class="product-media">
+                  <a class="product-image" href="product.html" tabindex="-1" aria-hidden="true">
+                    <img class="img-main" src="assets/images/p19.png" alt="" width="800" height="800" loading="lazy">
+                    <img class="img-hover" src="assets/images/p19-alt.png" alt="" width="800" height="800" loading="lazy">
+                  </a>
+                  <div class="product-badges"><span class="badge-tag badge-best">Bestseller</span></div>
+                  <div class="product-tools">
+                    <button class="tool-btn" type="button" data-wishlist-toggle aria-pressed="false" aria-label="Save Zentro Play X Console to wishlist"><i class="bi bi-heart" aria-hidden="true"></i></button>
+                    <button class="tool-btn" type="button" data-quick-view aria-label="Quick view: Zentro Play X Console"><i class="bi bi-eye" aria-hidden="true"></i></button>
+                    <button class="tool-btn" type="button" data-compare-toggle aria-pressed="false" aria-label="Compare Zentro Play X Console"><i class="bi bi-arrow-left-right" aria-hidden="true"></i></button>
+                  </div>
+                  <button class="product-add" type="button" data-add-to-cart><i class="bi bi-bag-plus" aria-hidden="true"></i> Add to cart</button>
+                </div>
+                <div class="product-body">
+                  <p class="product-cat">Zentro</p>
+                  <h3 class="product-title"><a href="product.html">Zentro Play X Console</a></h3>
+                  <div class="rating rating-sm"><span class="stars" role="img" aria-label="Rated 4.9 out of 5"><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-half" aria-hidden="true"></i></span> <span class="rating-count">(820)</span></div>
+                  <div class="product-price"><span class="price">$499</span></div>
+                  <ul class="product-swatches" aria-label="Colors"><li><button class="swatch is-active" type="button" style="--swatch: #f1f2f4" data-swatch-image="assets/images/p19.png" data-swatch-name="Cloud white" aria-pressed="true" aria-label="Cloud white"></button></li><li><button class="swatch" type="button" style="--swatch: #22252b" data-swatch-image="assets/images/p19-black.png" data-swatch-name="Midnight black" aria-pressed="false" aria-label="Midnight black"></button></li></ul>
+                  <p class="product-specs">4K 120 fps &middot; 1 TB SSD</p>
+                  <p class="product-desc">Fast loading, 4K games at up to 120 fps and a library of hundreds of titles.</p>
+                </div>
+              </article>
+            </div>
+            <div class="col" data-shop-item data-category="gaming" data-brand="zentro" data-offer="free-delivery" data-colors="black white volt" data-price="149" data-rating="4.6" data-stock="1" data-added="5" data-popularity="267" data-search="zentro pad elite controller gaming zentro hall-effect sticks &middot; 40 h a pro controller with drift-free sticks, back paddles and swappable thumb grips. midnight black cloud white volt">
+              <article class="product-card" data-product-id="zentro-pad-elite" data-name="Zentro Pad Elite Controller" data-price="149" data-image="assets/images/p20.png" data-url="product.html" data-variant="Midnight black">
+                <div class="product-media">
+                  <a class="product-image" href="product.html" tabindex="-1" aria-hidden="true">
+                    <img class="img-main" src="assets/images/p20.png" alt="" width="800" height="800" loading="lazy">
+                    <img class="img-hover" src="assets/images/p20-alt.png" alt="" width="800" height="800" loading="lazy">
+                  </a>
+                  <div class="product-badges"></div>
+                  <div class="product-tools">
+                    <button class="tool-btn" type="button" data-wishlist-toggle aria-pressed="false" aria-label="Save Zentro Pad Elite Controller to wishlist"><i class="bi bi-heart" aria-hidden="true"></i></button>
+                    <button class="tool-btn" type="button" data-quick-view aria-label="Quick view: Zentro Pad Elite Controller"><i class="bi bi-eye" aria-hidden="true"></i></button>
+                    <button class="tool-btn" type="button" data-compare-toggle aria-pressed="false" aria-label="Compare Zentro Pad Elite Controller"><i class="bi bi-arrow-left-right" aria-hidden="true"></i></button>
+                  </div>
+                  <button class="product-add" type="button" data-add-to-cart><i class="bi bi-bag-plus" aria-hidden="true"></i> Add to cart</button>
+                </div>
+                <div class="product-body">
+                  <p class="product-cat">Zentro</p>
+                  <h3 class="product-title"><a href="product.html">Zentro Pad Elite Controller</a></h3>
+                  <div class="rating rating-sm"><span class="stars" role="img" aria-label="Rated 4.6 out of 5"><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-half" aria-hidden="true"></i></span> <span class="rating-count">(267)</span></div>
+                  <div class="product-price"><span class="price">$149</span></div>
+                  <ul class="product-swatches" aria-label="Colors"><li><button class="swatch is-active" type="button" style="--swatch: #22252b" data-swatch-image="assets/images/p20.png" data-swatch-name="Midnight black" aria-pressed="true" aria-label="Midnight black"></button></li><li><button class="swatch" type="button" style="--swatch: #f1f2f4" data-swatch-image="assets/images/p20-white.png" data-swatch-name="Cloud white" aria-pressed="false" aria-label="Cloud white"></button></li><li><button class="swatch" type="button" style="--swatch: #d6f04a" data-swatch-image="assets/images/p20-volt.png" data-swatch-name="Volt" aria-pressed="false" aria-label="Volt"></button></li></ul>
+                  <p class="product-specs">Hall-effect sticks &middot; 40 h</p>
+                  <p class="product-desc">A pro controller with drift-free sticks, back paddles and swappable thumb grips.</p>
+                </div>
+              </article>
+            </div>
+            <div class="col" data-shop-item data-category="gaming" data-brand="arcwave" data-offer="sale free-delivery" data-colors="white" data-price="399" data-rating="4.4" data-stock="1" data-added="4" data-popularity="73" data-search="arcwave nexus vr headset gaming arcwave mixed reality &middot; 4k+ &middot; 128 gb step into mixed reality with sharp 4k+ lenses, hand tracking and no cables. cloud white">
+              <article class="product-card" data-product-id="arcwave-nexus-vr" data-name="Arcwave Nexus VR Headset" data-price="399" data-image="assets/images/p21.png" data-url="product.html" data-variant="Cloud white">
+                <div class="product-media">
+                  <a class="product-image" href="product.html" tabindex="-1" aria-hidden="true">
+                    <img class="img-main" src="assets/images/p21.png" alt="" width="800" height="800" loading="lazy">
+                    <img class="img-hover" src="assets/images/p21-alt.png" alt="" width="800" height="800" loading="lazy">
+                  </a>
+                  <div class="product-badges"><span class="badge-tag badge-sale">-11%</span></div>
+                  <div class="product-tools">
+                    <button class="tool-btn" type="button" data-wishlist-toggle aria-pressed="false" aria-label="Save Arcwave Nexus VR Headset to wishlist"><i class="bi bi-heart" aria-hidden="true"></i></button>
+                    <button class="tool-btn" type="button" data-quick-view aria-label="Quick view: Arcwave Nexus VR Headset"><i class="bi bi-eye" aria-hidden="true"></i></button>
+                    <button class="tool-btn" type="button" data-compare-toggle aria-pressed="false" aria-label="Compare Arcwave Nexus VR Headset"><i class="bi bi-arrow-left-right" aria-hidden="true"></i></button>
+                  </div>
+                  <button class="product-add" type="button" data-add-to-cart><i class="bi bi-bag-plus" aria-hidden="true"></i> Add to cart</button>
+                </div>
+                <div class="product-body">
+                  <p class="product-cat">Arcwave</p>
+                  <h3 class="product-title"><a href="product.html">Arcwave Nexus VR Headset</a></h3>
+                  <div class="rating rating-sm"><span class="stars" role="img" aria-label="Rated 4.4 out of 5"><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star" aria-hidden="true"></i></span> <span class="rating-count">(73)</span></div>
+                  <div class="product-price"><span class="price">$399</span> <del><span class="visually-hidden">Was </span>$449</del></div>
+                  <ul class="product-swatches" aria-label="Colors"><li><button class="swatch is-active" type="button" style="--swatch: #f1f2f4" data-swatch-image="assets/images/p21.png" data-swatch-name="Cloud white" aria-pressed="true" aria-label="Cloud white"></button></li></ul>
+                  <p class="product-specs">Mixed reality &middot; 4K+ &middot; 128 GB</p>
+                  <p class="product-desc">Step into mixed reality with sharp 4K+ lenses, hand tracking and no cables.</p>
+                </div>
+              </article>
+            </div>
+            <div class="col" data-shop-item data-category="accessories" data-brand="pulse" data-offer="" data-colors="white black" data-price="49" data-rating="4.7" data-stock="1" data-added="3" data-popularity="356" data-search="pulse charge 65w gan charger accessories pulse 65 w &middot; 3 ports &middot; foldable plug one small charger for your laptop, phone and earbuds, with three fast ports. cloud white midnight black">
+              <article class="product-card" data-product-id="pulse-charge-65" data-name="Pulse Charge 65W GaN Charger" data-price="49" data-image="assets/images/p22.png" data-url="product.html" data-variant="Cloud white">
+                <div class="product-media">
+                  <a class="product-image" href="product.html" tabindex="-1" aria-hidden="true">
+                    <img class="img-main" src="assets/images/p22.png" alt="" width="800" height="800" loading="lazy">
+                    <img class="img-hover" src="assets/images/p22-alt.png" alt="" width="800" height="800" loading="lazy">
+                  </a>
+                  <div class="product-badges"></div>
+                  <div class="product-tools">
+                    <button class="tool-btn" type="button" data-wishlist-toggle aria-pressed="false" aria-label="Save Pulse Charge 65W GaN Charger to wishlist"><i class="bi bi-heart" aria-hidden="true"></i></button>
+                    <button class="tool-btn" type="button" data-quick-view aria-label="Quick view: Pulse Charge 65W GaN Charger"><i class="bi bi-eye" aria-hidden="true"></i></button>
+                    <button class="tool-btn" type="button" data-compare-toggle aria-pressed="false" aria-label="Compare Pulse Charge 65W GaN Charger"><i class="bi bi-arrow-left-right" aria-hidden="true"></i></button>
+                  </div>
+                  <button class="product-add" type="button" data-add-to-cart><i class="bi bi-bag-plus" aria-hidden="true"></i> Add to cart</button>
+                </div>
+                <div class="product-body">
+                  <p class="product-cat">Pulse</p>
+                  <h3 class="product-title"><a href="product.html">Pulse Charge 65W GaN Charger</a></h3>
+                  <div class="rating rating-sm"><span class="stars" role="img" aria-label="Rated 4.7 out of 5"><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-half" aria-hidden="true"></i></span> <span class="rating-count">(356)</span></div>
+                  <div class="product-price"><span class="price">$49</span></div>
+                  <ul class="product-swatches" aria-label="Colors"><li><button class="swatch is-active" type="button" style="--swatch: #f1f2f4" data-swatch-image="assets/images/p22.png" data-swatch-name="Cloud white" aria-pressed="true" aria-label="Cloud white"></button></li><li><button class="swatch" type="button" style="--swatch: #22252b" data-swatch-image="assets/images/p22-black.png" data-swatch-name="Midnight black" aria-pressed="false" aria-label="Midnight black"></button></li></ul>
+                  <p class="product-specs">65 W &middot; 3 ports &middot; Foldable plug</p>
+                  <p class="product-desc">One small charger for your laptop, phone and earbuds, with three fast ports.</p>
+                </div>
+              </article>
+            </div>
+            <div class="col" data-shop-item data-category="accessories" data-brand="orbit" data-offer="sale" data-colors="black blue" data-price="59" data-rating="4.5" data-stock="1" data-added="2" data-popularity="198" data-search="orbit power 20k power bank accessories orbit 20,000 mah &middot; 45 w fast charge charge a phone four times or top up a laptop, with a built-in display and usb-c. midnight black glacier blue">
+              <article class="product-card" data-product-id="orbit-power-20k" data-name="Orbit Power 20K Power Bank" data-price="59" data-image="assets/images/p23.png" data-url="product.html" data-variant="Midnight black">
+                <div class="product-media">
+                  <a class="product-image" href="product.html" tabindex="-1" aria-hidden="true">
+                    <img class="img-main" src="assets/images/p23.png" alt="" width="800" height="800" loading="lazy">
+                    <img class="img-hover" src="assets/images/p23-alt.png" alt="" width="800" height="800" loading="lazy">
+                  </a>
+                  <div class="product-badges"><span class="badge-tag badge-sale">-25%</span></div>
+                  <div class="product-tools">
+                    <button class="tool-btn" type="button" data-wishlist-toggle aria-pressed="false" aria-label="Save Orbit Power 20K Power Bank to wishlist"><i class="bi bi-heart" aria-hidden="true"></i></button>
+                    <button class="tool-btn" type="button" data-quick-view aria-label="Quick view: Orbit Power 20K Power Bank"><i class="bi bi-eye" aria-hidden="true"></i></button>
+                    <button class="tool-btn" type="button" data-compare-toggle aria-pressed="false" aria-label="Compare Orbit Power 20K Power Bank"><i class="bi bi-arrow-left-right" aria-hidden="true"></i></button>
+                  </div>
+                  <button class="product-add" type="button" data-add-to-cart><i class="bi bi-bag-plus" aria-hidden="true"></i> Add to cart</button>
+                </div>
+                <div class="product-body">
+                  <p class="product-cat">Orbit</p>
+                  <h3 class="product-title"><a href="product.html">Orbit Power 20K Power Bank</a></h3>
+                  <div class="rating rating-sm"><span class="stars" role="img" aria-label="Rated 4.5 out of 5"><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-half" aria-hidden="true"></i></span> <span class="rating-count">(198)</span></div>
+                  <div class="product-price"><span class="price">$59</span> <del><span class="visually-hidden">Was </span>$79</del></div>
+                  <ul class="product-swatches" aria-label="Colors"><li><button class="swatch is-active" type="button" style="--swatch: #22252b" data-swatch-image="assets/images/p23.png" data-swatch-name="Midnight black" aria-pressed="true" aria-label="Midnight black"></button></li><li><button class="swatch" type="button" style="--swatch: #9fc4e8" data-swatch-image="assets/images/p23-blue.png" data-swatch-name="Glacier blue" aria-pressed="false" aria-label="Glacier blue"></button></li></ul>
+                  <p class="product-specs">20,000 mAh &middot; 45 W fast charge</p>
+                  <p class="product-desc">Charge a phone four times or top up a laptop, with a built-in display and USB-C.</p>
+                </div>
+              </article>
+            </div>
+            <div class="col" data-shop-item data-category="accessories" data-brand="helix" data-offer="new free-delivery" data-colors="white graphite" data-price="129" data-rating="4.6" data-stock="1" data-added="1" data-popularity="141" data-search="helix tactile 75 keyboard accessories helix wireless &middot; hot-swap &middot; rgb a compact mechanical keyboard with smooth keys, hot-swap switches and three device pairing. cloud white graphite">
+              <article class="product-card" data-product-id="helix-tactile-75" data-name="Helix Tactile 75 Keyboard" data-price="129" data-image="assets/images/p24.png" data-url="product.html" data-variant="Cloud white">
+                <div class="product-media">
+                  <a class="product-image" href="product.html" tabindex="-1" aria-hidden="true">
+                    <img class="img-main" src="assets/images/p24.png" alt="" width="800" height="800" loading="lazy">
+                    <img class="img-hover" src="assets/images/p24-alt.png" alt="" width="800" height="800" loading="lazy">
+                  </a>
+                  <div class="product-badges"><span class="badge-tag badge-new">New</span></div>
+                  <div class="product-tools">
+                    <button class="tool-btn" type="button" data-wishlist-toggle aria-pressed="false" aria-label="Save Helix Tactile 75 Keyboard to wishlist"><i class="bi bi-heart" aria-hidden="true"></i></button>
+                    <button class="tool-btn" type="button" data-quick-view aria-label="Quick view: Helix Tactile 75 Keyboard"><i class="bi bi-eye" aria-hidden="true"></i></button>
+                    <button class="tool-btn" type="button" data-compare-toggle aria-pressed="false" aria-label="Compare Helix Tactile 75 Keyboard"><i class="bi bi-arrow-left-right" aria-hidden="true"></i></button>
+                  </div>
+                  <button class="product-add" type="button" data-add-to-cart><i class="bi bi-bag-plus" aria-hidden="true"></i> Add to cart</button>
+                </div>
+                <div class="product-body">
+                  <p class="product-cat">Helix</p>
+                  <h3 class="product-title"><a href="product.html">Helix Tactile 75 Keyboard</a></h3>
+                  <div class="rating rating-sm"><span class="stars" role="img" aria-label="Rated 4.6 out of 5"><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-fill" aria-hidden="true"></i><i class="bi bi-star-half" aria-hidden="true"></i></span> <span class="rating-count">(141)</span></div>
+                  <div class="product-price"><span class="price">$129</span></div>
+                  <ul class="product-swatches" aria-label="Colors"><li><button class="swatch is-active" type="button" style="--swatch: #f1f2f4" data-swatch-image="assets/images/p24.png" data-swatch-name="Cloud white" aria-pressed="true" aria-label="Cloud white"></button></li><li><button class="swatch" type="button" style="--swatch: #55595f" data-swatch-image="assets/images/p24-graphite.png" data-swatch-name="Graphite" aria-pressed="false" aria-label="Graphite"></button></li></ul>
+                  <p class="product-specs">Wireless &middot; Hot-swap &middot; RGB</p>
+                  <p class="product-desc">A compact mechanical keyboard with smooth keys, hot-swap switches and three device pairing.</p>
+                </div>
+              </article>
+            </div>
+            </div>
+
+            <div class="shop-empty" data-shop-empty hidden>
+              <i class="bi bi-search" aria-hidden="true"></i>
+              <h2>No products match your filters</h2>
+              <p>Try removing a filter or searching for something else.</p>
+              <button class="btn btn-primary" type="button" data-filter-reset>Clear all filters</button>
+            </div>
+
+            <div class="shop-more" data-shop-more>
+              <p>You have viewed <span data-visible-count>12</span> of <span data-result-count>24</span> products</p>
+              <div class="shop-more-track"><span data-more-bar></span></div>
+              <button class="btn btn-outline-dark" type="button" data-load-more>Load more products</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <section class="usp-strip usp-footer" aria-label="Why shop with us">
+    <div class="container">
+      <div class="usp-box">
+        <div class="row g-3 g-lg-4">
+        <div class="col-6 col-lg-3">
+          <div class="usp">
+            <i class="bi bi-truck" aria-hidden="true"></i>
+            <div><h3>Free delivery</h3><p>On orders over $99</p></div>
+          </div>
+        </div>
+        <div class="col-6 col-lg-3">
+          <div class="usp">
+            <i class="bi bi-arrow-repeat" aria-hidden="true"></i>
+            <div><h3>30-day returns</h3><p>Easy returns, no questions</p></div>
+          </div>
+        </div>
+        <div class="col-6 col-lg-3">
+          <div class="usp">
+            <i class="bi bi-shield-check" aria-hidden="true"></i>
+            <div><h3>2-year warranty</h3><p>On every product we sell</p></div>
+          </div>
+        </div>
+        <div class="col-6 col-lg-3">
+          <div class="usp">
+            <i class="bi bi-credit-card" aria-hidden="true"></i>
+            <div><h3>Pay in 4</h3><p>Interest-free with Vantara Pay</p></div>
+          </div>
+        </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Newsletter ===== -->
+  <section class="footer-news">
+    <div class="container">
+      <div class="footer-news-inner">
+        <div class="footer-news-text">
+          <i class="bi bi-envelope-paper" aria-hidden="true"></i>
+          <div>
+            <h2>Get $20 off your first order</h2>
+            <p>Deals, launches and buying guides. One email a week, never spam.</p>
+          </div>
+        </div>
+        <form class="footer-form needs-validation" action="#" method="post" novalidate data-success="You are in! Your $20 code is on its way.">
+          <label class="visually-hidden" for="footerEmail">Email address</label>
+          <input class="form-control" id="footerEmail" name="email" type="email" placeholder="Your email address" autocomplete="email" required>
+          <button class="btn btn-accent" type="submit">Subscribe</button>
+          <div class="invalid-feedback">Please enter a valid email address.</div>
+          <p class="form-note" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer class="shop-footer">
+    <div class="container">
+      <div class="row g-4 g-lg-5">
+        <div class="col-12 col-lg-4">
+          <a class="footer-logo" href="index.html"><img src="assets/images/logo-light.svg" alt="Vantara" width="160" height="40"></a>
+          <p class="footer-about">Lorem ipsum dolor sit amet, consectetur adipiscing elit. The latest phones, laptops, audio and smart tech, with expert help before and after you buy.</p>
+          <a class="footer-phone" href="tel:+15550142200"><i class="bi bi-headset" aria-hidden="true"></i><span><small>Got a question? Call us 7 days</small><strong>+1 (555) 014-2200</strong></span></a>
+          <ul class="social-links"><li><a href="#" aria-label="Facebook"><i class="bi bi-facebook" aria-hidden="true"></i></a></li><li><a href="#" aria-label="Instagram"><i class="bi bi-instagram" aria-hidden="true"></i></a></li><li><a href="#" aria-label="YouTube"><i class="bi bi-youtube" aria-hidden="true"></i></a></li><li><a href="#" aria-label="TikTok"><i class="bi bi-tiktok" aria-hidden="true"></i></a></li><li><a href="#" aria-label="X"><i class="bi bi-twitter-x" aria-hidden="true"></i></a></li></ul>
+        </div>
+        <div class="col-6 col-md-3 col-lg-2">
+          <h2 class="footer-title">Shop</h2>
+          <ul class="footer-links">
+            <li><a href="shop0fec.html?category=phones">Smartphones</a></li>
+            <li><a href="shop288b.html?category=computers">Laptops &amp; Tablets</a></li>
+            <li><a href="shop0212.html?category=audio">Headphones &amp; Audio</a></li>
+            <li><a href="shop1fb2.html?category=wearables">Smartwatches</a></li>
+            <li><a href="shop166e.html?category=cameras">Cameras &amp; Drones</a></li>
+            <li><a href="shopa4a0.html?category=displays">TV &amp; Monitors</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-md-3 col-lg-2">
+          <h2 class="footer-title">Help</h2>
+          <ul class="footer-links">
+            <li><a href="faq.html">Help center</a></li>
+            <li><a href="track-order.html">Track your order</a></li>
+            <li><a href="policy.html">Warranty &amp; returns</a></li>
+            <li><a href="trade-in.html">Trade-in</a></li>
+            <li><a href="contact.html">Contact us</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-md-3 col-lg-2">
+          <h2 class="footer-title">Company</h2>
+          <ul class="footer-links">
+            <li><a href="about.html">About us</a></li>
+            <li><a href="contact.html">Our stores</a></li>
+            <li><a href="brands.html">Brands</a></li>
+            <li><a href="blog.html">Tech guides</a></li>
+            <li><a href="deals.html">Deals</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-md-3 col-lg-2">
+          <h2 class="footer-title">Get the app</h2>
+          <div class="app-buttons">
+            <a class="app-btn" href="#"><i class="bi bi-apple" aria-hidden="true"></i><span><small>Download on the</small>App Store</span></a>
+            <a class="app-btn" href="#"><i class="bi bi-google-play" aria-hidden="true"></i><span><small>Get it on</small>Google Play</span></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span data-year>2026</span> Vantara. All rights reserved.</p>
+        <ul class="payment-icons" aria-label="Payment methods we accept">
+          <li><i class="bi bi-credit-card-2-front" aria-hidden="true"></i><span class="visually-hidden">Credit card</span></li>
+          <li><i class="bi bi-paypal" aria-hidden="true"></i><span class="visually-hidden">PayPal</span></li>
+          <li><i class="bi bi-apple" aria-hidden="true"></i><span class="visually-hidden">Apple Pay</span></li>
+          <li><i class="bi bi-google" aria-hidden="true"></i><span class="visually-hidden">Google Pay</span></li>
+          <li><i class="bi bi-bank" aria-hidden="true"></i><span class="visually-hidden">Bank transfer</span></li>
+        </ul>
+        <ul class="footer-bottom-links">
+          <li><a href="policy.html">Privacy</a></li>
+          <li><a href="policy.html">Terms</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== Quick view ===== -->
+  <div class="modal fade quick-view" role="dialog" id="quickView" tabindex="-1" aria-labelledby="quickViewTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content">
+        <button class="btn-close" type="button" data-bs-dismiss="modal" aria-label="Close"></button>
+        <div class="row g-0">
+          <div class="col-md-6">
+            <div class="qv-media"><img data-qv-image src="assets/images/p01.png" alt="" width="800" height="800"></div>
+          </div>
+          <div class="col-md-6">
+            <div class="qv-body" data-qv-product data-product-id="" data-name="" data-price="0" data-image="" data-url="product.html" data-variant="">
+              <p class="product-cat" data-qv-category></p>
+              <h2 class="qv-title" id="quickViewTitle" data-qv-name>Product</h2>
+              <div data-qv-rating></div>
+              <div class="summary-price" data-qv-price></div>
+              <p class="qv-text" data-qv-blurb></p>
+              <div class="option-group">
+                <p class="option-label">Color: <span data-qv-color></span></p>
+                <div class="swatch-list" data-qv-swatches></div>
+              </div>
+              <div class="buy-row">
+                <div class="qty">
+                  <button type="button" data-qty-minus aria-label="Decrease quantity"><i class="bi bi-dash" aria-hidden="true"></i></button>
+                  <input type="number" value="1" min="1" max="20" inputmode="numeric" aria-label="Quantity" data-qty-input>
+                  <button type="button" data-qty-plus aria-label="Increase quantity"><i class="bi bi-plus" aria-hidden="true"></i></button>
+                </div>
+                <button class="btn btn-primary flex-grow-1" type="button" data-add-to-cart>Add to cart</button>
+                <button class="icon-btn icon-btn-outline" type="button" data-wishlist-toggle aria-pressed="false" aria-label="Save to wishlist"><i class="bi bi-heart" aria-hidden="true"></i></button>
+              </div>
+              <a class="link-arrow" href="product.html">View full details <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== Notifications ===== -->
+  <div class="toast-container shop-toasts" id="shopToasts" aria-live="polite" aria-atomic="false"></div>
+
+  <!-- ===== Mobile shortcut bar ===== -->
+  <nav class="mobile-bar d-lg-none" aria-label="Shortcuts">
+    <a href="index.html"><i class="bi bi-house" aria-hidden="true"></i><span>Home</span></a>
+    <button type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu" aria-controls="mobileMenu"><i class="bi bi-grid" aria-hidden="true"></i><span>Categories</span></button>
+    <button type="button" data-search-focus><i class="bi bi-search" aria-hidden="true"></i><span>Search</span></button>
+    <a href="wishlist.html"><i class="bi bi-heart" aria-hidden="true"></i><span>Wishlist</span><span class="count" data-wishlist-count>0</span></a>
+    <button type="button" data-bs-toggle="offcanvas" data-bs-target="#miniCart" aria-controls="miniCart"><i class="bi bi-bag" aria-hidden="true"></i><span>Cart</span><span class="count" data-cart-count>0</span></button>
+  </nav>
+
+  <!-- Back to top -->
+  <button class="back-to-top" type="button" aria-label="Back to top">
+    <svg class="progress-ring" viewBox="0 0 52 52" aria-hidden="true"><circle cx="26" cy="26" r="24"/></svg>
+    <i class="bi bi-arrow-up" aria-hidden="true"></i>
+  </button>
+
+  <!-- Vendor JS -->
+  <script src="../../../../cdn.jsdelivr.net/npm/jquery%404.0.0/dist/jquery.min.js"></script>
+  <script src="../../../../cdn.jsdelivr.net/npm/bootstrap%405.3.9/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../../../../cdn.jsdelivr.net/npm/swiper%4014.4.0/swiper-bundle.min.js"></script>
+  <script src="../../../../cdn.jsdelivr.net/npm/glightbox%403.3.1/dist/js/glightbox.min.js"></script>
+
+  <!-- Template JS -->
+  <script src="assets/js/data/electronics-products.js"></script>
+  <script src="assets/js/i18n.js"></script>
+  <script src="assets/js/core.js"></script>
+  <script src="assets/js/shop.js"></script>
+  <script src="assets/js/assistant.js"></script>
+</body>
+
+<!-- Mirrored from templates.zikzen.com/vantara/demo/electronics/shop.html?q=noise by HTTrack Website Copier/3.x [XR&CO'2014], Wed, 23 Dec 2026 07:50:05 GMT -->
+</html>
