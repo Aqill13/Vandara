@@ -1,0 +1,71 @@
+ .packshot-work/abo-listings.tar                    | Bin [31m0[m -> [32m7397376[m bytes
+ .packshot-work/candidates.json                     |   1 [32m+[m
+ .packshot-work/categories.cjs                      |   9 [32m+[m
+ .packshot-work/commons.cjs                         |  22 [32m+[m
+ .packshot-work/commons.json                        |   1 [32m+[m
+ .packshot-work/package-lock.json                   | 599 [32m+++++++++++++++++++++[m
+ .packshot-work/package.json                        |   5 [32m+[m
+ .packshot-work/scan.cjs                            |  34 [32m++[m
+ download-images.mjs                                |  84 [32m+++[m
+ image-candidates.json                              | 130 [32m+++++[m
+ image-download.cjs                                 |  41 [32m++[m
+ image-metadata.cjs                                 |  29 [32m+[m
+ image-metadata.json                                | 110 [32m++++[m
+ image-research.cjs                                 |  33 [32m++[m
+ image-review/airpods-pro-2-usb-c.jpg               | Bin [31m0[m -> [32m304030[m bytes
+ image-review/apple-20w-usb-c-power-adapter.jpg     | Bin [31m0[m -> [32m42872[m bytes
+ image-review/apple-watch-series-10-42-mm-gps.png   | Bin [31m0[m -> [32m463248[m bytes
+ image-review/canon-eos-r50-body.jpg                | Bin [31m0[m -> [32m227182[m bytes
+ image-review/canon-eos-r6-mark-ii-body.jpg         | Bin [31m0[m -> [32m59212[m bytes
+ image-review/canon-eos-r8-body.jpg                 | Bin [31m0[m -> [32m131108[m bytes
+ image-review/galaxy-s25-ultra-256-gb.png           | Bin [31m0[m -> [32m776688[m bytes
+ image-review/galaxy-watch7-40-mm-bluetooth.jpg     | Bin [31m0[m -> [32m191252[m bytes
+ image-review/ideapad-slim-3-15abr8-82xm00jgph.jpg  | Bin [31m0[m -> [32m77725[m bytes
+ image-review/jbl-flip-6.jpg                        | Bin [31m0[m -> [32m170737[m bytes
+ image-review/lg-27gs95qe-b-27-monitor.jpg          | Bin [31m0[m -> [32m76729[m bytes
+ image-review/lg-27up850k-w-27-monitor.jpg          | Bin [31m0[m -> [32m274933[m bytes
+ image-review/logitech-g502-x-wired.jpg             | Bin [31m0[m -> [32m141160[m bytes
+ .../macbook-air-13-inch-m4-16-gb-256-gb.jpg        | Bin [31m0[m -> [32m301958[m bytes
+ image-review/playstation-5-pro-2-tb.jpg            | Bin [31m0[m -> [32m136721[m bytes
+ image-review/playstation-5-slim-digital-1-tb.jpg   | Bin [31m0[m -> [32m94476[m bytes
+ image-review/redmi-note-14-4g-128-gb.png           | Bin [31m0[m -> [32m369513[m bytes
+ image-review/rog-ally-x-rc72la-1-tb.png            | Bin [31m0[m -> [32m2278111[m bytes
+ image-review/sony-bravia-3-k-65s30-65-tv.jpg       | Bin [31m0[m -> [32m160559[m bytes
+ image-review/sony-wh-1000xm5.jpg                   | Bin [31m0[m -> [32m134982[m bytes
+ image-review/thinkpad-t14-gen-5-amd-21mc0059mx.jpg | Bin [31m0[m -> [32m214339[m bytes
+ image-review/xiaomi-smart-band-9.jpg               | Bin [31m0[m -> [32m110699[m bytes
+ image-wiki.cjs                                     |  22 [32m+[m
+ image-wiki.json                                    | 180 [32m+++++++[m
+ openverse-research.cjs                             |  24 [32m+[m
+ openverse-results.json                             |  81 [32m+++[m
+ .../demo/electronics/assets/css/electronics.css    |  36 [32m++[m
+ .../assets/images/product-placeholder.svg          |   2 [32m+[m[31m-[m
+ .../images/products/airpods-pro-2-usb-c.webp       | Bin [31m0[m -> [32m14652[m bytes
+ .../products/apple-20w-usb-c-power-adapter.webp    | Bin [31m0[m -> [32m4844[m bytes
+ .../products/apple-watch-series-10-42-mm-gps.webp  | Bin [31m0[m -> [32m24168[m bytes
+ .../assets/images/products/canon-eos-r50-body.webp | Bin [31m0[m -> [32m88938[m bytes
+ .../images/products/canon-eos-r6-mark-ii-body.webp | Bin [31m0[m -> [32m61584[m bytes
+ .../assets/images/products/canon-eos-r8-body.webp  | Bin [31m0[m -> [32m71892[m bytes
+ .../images/products/galaxy-s25-ultra-256-gb.webp   | Bin [31m0[m -> [32m18020[m bytes
+ .../products/galaxy-watch7-40-mm-bluetooth.webp    | Bin [31m0[m -> [32m35352[m bytes
+ .../products/ideapad-slim-3-15abr8-82xm00jgph.webp | Bin [31m0[m -> [32m26732[m bytes
+ .../assets/images/products/iphone-16e-128-gb.webp  | Bin [31m0[m -> [32m3260[m bytes
+ .../assets/images/products/jbl-flip-6.webp         | Bin [31m0[m -> [32m79782[m bytes
+ .../images/products/lg-27gs95qe-b-27-monitor.webp  | Bin [31m0[m -> [32m69268[m bytes
+ .../images/products/lg-27up850k-w-27-monitor.webp  | Bin [31m0[m -> [32m93080[m bytes
+ .../images/products/logitech-g502-x-wired.webp     | Bin [31m0[m -> [32m18926[m bytes
+ .../images/products/logitech-mx-master-3s.webp     | Bin [31m0[m -> [32m19498[m bytes
+ .../macbook-air-13-inch-m4-16-gb-256-gb.webp       | Bin [31m0[m -> [32m49688[m bytes
+ .../images/products/playstation-5-pro-2-tb.webp    | Bin [31m0[m -> [32m21884[m bytes
+ .../products/playstation-5-slim-digital-1-tb.webp  | Bin [31m0[m -> [32m18234[m bytes
+ .../images/products/redmi-note-14-4g-128-gb.webp   | Bin [31m0[m -> [32m22520[m bytes
+ .../images/products/rog-ally-x-rc72la-1-tb.webp    | Bin [31m0[m -> [32m36204[m bytes
+ .../products/sony-bravia-3-k-65s30-65-tv.webp      | Bin [31m0[m -> [32m71044[m bytes
+ .../assets/images/products/sony-wh-1000xm5.webp    | Bin [31m0[m -> [32m17502[m bytes
+ .../thinkpad-t14-gen-5-amd-21mc0059mx.webp         | Bin [31m0[m -> [32m46384[m bytes
+ .../images/products/xiaomi-smart-band-9.webp       | Bin [31m0[m -> [32m33490[m bytes
+ .../assets/js/data/electronics-products.js         | 144 [32m++[m[31m---[m
+ .../vantara/demo/electronics/assets/js/i18n.js     |   1 [32m+[m
+ .../vantara/demo/electronics/assets/js/shop.js     |  13 [32m+[m[31m-[m
+ .../vantara/demo/electronics/image-credits.html    |   4 [32m+[m
+ 70 files changed, 1530 insertions(+), 75 deletions(-)
