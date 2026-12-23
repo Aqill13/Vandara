@@ -9611,6 +9611,11 @@ html[lang="az"] .shop-menu > li { flex-shrink: 0; }
 .product-image img,
 .hero-art img {
   object-fit: contain;
+  width: 100%;
+  margin-left: 0;
+  border: 1px solid rgba(255, 255, 255, .35);
+  border-radius: clamp(1rem, 2vw, 1.75rem);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, .22);
 }
 .catalog-product-summary .buy-row { flex-wrap: wrap; }
 .catalog-product-summary .option-cards .option-pill { min-width: 0; overflow-wrap: anywhere; }
