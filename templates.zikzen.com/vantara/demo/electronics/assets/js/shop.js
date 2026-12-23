@@ -700,8 +700,21 @@
     if (p && !$(this).closest("#shopGrid").length) $(this).replaceWith(cardHtml(p));
   });
   $("[data-featured-catalog]").each(function () {
-    var p = findProduct($(this).attr("data-featured-catalog"));
-    if (p) $(this).replaceWith(cardHtml(p));
+    var $featured = $(this);
+    var p = findProduct($featured.attr("data-featured-catalog"));
+    if (!p) { $featured.hide(); return; }
+    var image = $featured.attr("data-featured-image") || p.image;
+    $featured.attr({ "data-product-id": p.id, "data-name": p.name, "data-price": p.price, "data-image": p.image });
+    $featured.find("[data-featured-content]").html(
+      '<a class="deal-media" href="' + escapeHtml(detailUrl(p)) + '"><img src="' + escapeHtml(image) +
+      '" alt="' + escapeHtml(p.name) + '" width="800" height="800"></a>' +
+      '<div class="deal-info"><h3 class="deal-title"><a href="' + escapeHtml(detailUrl(p)) + '">' +
+      escapeHtml(p.name) + '</a></h3><div class="product-price deal-price"><span class="price">' + money(p.price) + '</span>' +
+      (p.oldPrice ? '<del>' + money(p.oldPrice) + '</del>' : '') + '</div>' +
+      '<p class="deal-availability">' + (p.inStock ? 'In stock' : 'Sold out') + '</p>' +
+      '<button class="featured-deal-add" type="button" data-add-to-cart' + (p.inStock ? '' : ' disabled') +
+      '><i class="bi bi-bag-plus" aria-hidden="true"></i> Add to cart</button></div>'
+    );
   });
   $("[data-catalog-bundle]").each(function () {
     var $bundle = $(this);
