@@ -9605,6 +9605,11 @@ html[lang="az"] .shop-menu > li { flex-shrink: 0; }
   border-radius: var(--radius-lg);
   background: var(--surface-soft);
 }
+.catalog-product-media img,
+.product-image img,
+.hero-art img {
+  object-fit: contain;
+}
 .catalog-product-summary .buy-row { flex-wrap: wrap; }
 .catalog-product-summary .option-cards .option-pill { min-width: 0; overflow-wrap: anywhere; }
 .catalog-product-summary .option-cards { grid-template-columns: repeat(auto-fit, minmax(min(8rem, 100%), 1fr)); }
@@ -9613,3 +9618,34 @@ html[lang="az"] .shop-menu > li { flex-shrink: 0; }
   .catalog-product-summary .buy-row .btn { flex-basis: 100%; order: 2; }
   .catalog-product-summary .buy-row .qty { margin-right: auto; }
 }
+
+/* Keep catalog packshots fully visible in product and shopping surfaces. */
+.search-hit img,
+.mini-cart-thumb img,
+.product-image img,
+.mini-product-image img,
+.hero-art img,
+.deal-media img,
+.gallery-thumbs .swiper-slide img,
+.zoom-frame img,
+.recent-card img,
+.bundle-item img,
+.sticky-buy-inner img,
+.qv-media img,
+.shop-toast img,
+.cart-thumb img,
+.summary-thumb img,
+.compare-image img,
+.bundle-thumbs img,
+.featured-media img {
+  object-fit: contain;
+}
+
+.gallery-thumbs .swiper-slide img,
+.assistant-card img,
+.ai-analysis-card img {
+  object-fit: contain;
+  aspect-ratio: 1;
+}
+.assistant-card img { width: 48px; height: 48px; }
+.ai-analysis-card img { width: 56px; height: 56px; }

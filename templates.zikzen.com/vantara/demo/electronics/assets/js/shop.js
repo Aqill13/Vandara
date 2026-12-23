@@ -179,7 +179,13 @@
   /* ----------------------------------------------------------------
    * 02. Cart
    * -------------------------------------------------------------- */
-  var cart = read(KEYS.cart);
+  function refreshCartImages(items) {
+    return items.map(function (item) {
+      var product = findProduct(item.id);
+      return product ? $.extend({}, item, { image: product.image }) : item;
+    });
+  }
+  var cart = refreshCartImages(read(KEYS.cart));
   var lastCount = null;
 
   function cartCount() {
@@ -651,6 +657,9 @@
    * -------------------------------------------------------------- */
   // Populate catalog-dependent UI before initializing the existing filters.
   var brands = [...new Set(CATALOG.map(function (p) { return p.brand; }))].sort();
+  $(".footer-bottom-links").each(function () {
+    $("<li>").append($("<a>", { href: "image-credits.html", text: "Image credits" })).appendTo(this);
+  });
   $(".brand-list").each(function () {
     var $list = $(this).empty();
     brands.forEach(function (brand) {
@@ -2048,7 +2057,7 @@
   // Keep several open tabs in sync
   $(window).on("storage", function (event) {
     var key = event.originalEvent ? event.originalEvent.key : event.key;
-    if (key === KEYS.cart) { cart = read(KEYS.cart); renderCart(); }
+    if (key === KEYS.cart) { cart = refreshCartImages(read(KEYS.cart)); renderCart(); }
     if (key === KEYS.wishlist || key === KEYS.compare) {
       lists = { wishlist: read(KEYS.wishlist), compare: read(KEYS.compare) };
       renderLists();

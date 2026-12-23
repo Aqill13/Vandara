@@ -1,0 +1,180 @@
+[
+  {
+    "title": "IPhone_16e",
+    "status": 200,
+    "images": [
+      "File:IPhone_16e_black_rear_view.jpg"
+    ]
+  },
+  {
+    "title": "Samsung_Galaxy_S25",
+    "status": 200,
+    "images": [
+      "File:第一手！Samsung_Galaxy_S25系列拿到了：5个升级！S_Pen不支持蓝牙了？_(2160p_50fps_VP9-96kbit_AAC)-00.00.07.100.png",
+      "File:第一手！Samsung_Galaxy_S25系列拿到了：5个升级！S_Pen不支持蓝牙了？_(2160p_50fps_VP9-96kbit_AAC)-00.06.03.789.png",
+      "File:Samsung_Galaxy_S25_Edge_(2).jpg",
+      "File:S25_Ultra.jpg",
+      "File:第一手！Samsung_Galaxy_S25系列拿到了：5个升级！S_Pen不支持蓝牙了？_(2160p_50fps_VP9-96kbit_AAC)-00.06.03.789.png"
+    ]
+  },
+  {
+    "title": "Redmi_Note_14",
+    "status": 200,
+    "images": []
+  },
+  {
+    "title": "Lenovo_IdeaPad",
+    "status": 200,
+    "images": [
+      "File:IdeaPad_Logo.png",
+      "File:Lenovo_IdeaPad_320.jpg",
+      "File:LenovoIdeaPadYogaConfig.jpeg",
+      "File:LenovoYogaBox.jpg",
+      "File:Lenovo_ideapad_S12.jpg"
+    ]
+  },
+  {
+    "title": "ThinkPad_T_series",
+    "status": 200,
+    "images": [
+      "File:ThinkPad_T14.jpg",
+      "File:ThinkPad_T20.jpg",
+      "File:T43p_opened.jpg",
+      "File:Lenovo_ThinkPad_T410_laptop_(cropped).jpg",
+      "File:IBM_ThinkPad_Laptop.JPG"
+    ]
+  },
+  {
+    "title": "MacBook_Air",
+    "status": 200,
+    "images": [
+      "File:Macbook_Air_15_inch_-_2_(blurred).jpg",
+      "File:SteveJobsMacbookAir.JPG",
+      "File:MacBook_Air_Mid_2012.png",
+      "File:MacBook_Air_(3rd_generation,_space_gray).png",
+      "File:Macbook_Air_M1_Silver_PNG.png"
+    ]
+  },
+  {
+    "title": "JBL_Flip",
+    "status": 404,
+    "images": []
+  },
+  {
+    "title": "Sony_WH-1000XM5",
+    "status": 404,
+    "images": []
+  },
+  {
+    "title": "AirPods_Pro",
+    "status": 200,
+    "images": [
+      "File:AirPods_Pro_3_with_case.jpg",
+      "File:Apple_H1_SiP_top.png",
+      "File:Apple_H1_SiP_bottom.png"
+    ]
+  },
+  {
+    "title": "Samsung_Galaxy_Watch_7",
+    "status": 200,
+    "images": [
+      "File:Galaxy_Watch_7.jpg"
+    ]
+  },
+  {
+    "title": "Xiaomi_Smart_Band_9",
+    "status": 200,
+    "images": []
+  },
+  {
+    "title": "Apple_Watch_Series_10",
+    "status": 200,
+    "images": [
+      "File:Apple_Watch_Series_10.jpg",
+      "File:Apple_Watch_Series_4_40mm_space_gray_Aluminum.jpg",
+      "File:Apple_Watch_back_sensors.jpg",
+      "File:Apple_Watch_discovery_table.jpg",
+      "File:Apple_S1_module.png"
+    ]
+  },
+  {
+    "title": "Canon_EOS_R50",
+    "status": 200,
+    "images": [
+      "File:Canon_EOS_R50_(52694437103).jpg"
+    ]
+  },
+  {
+    "title": "Canon_EOS_R8",
+    "status": 200,
+    "images": [
+      "File:Canon_EOS_R8_27_may_2023c.jpg"
+    ]
+  },
+  {
+    "title": "Canon_EOS_R6_Mark_II",
+    "status": 200,
+    "images": [
+      "File:Canon_EOS_R6_Mark_II_-_by_Henry_Söderlund_(52546794891).jpg"
+    ]
+  },
+  {
+    "title": "LG_27UP850K",
+    "status": 404,
+    "images": []
+  },
+  {
+    "title": "LG_27GS95QE",
+    "status": 404,
+    "images": []
+  },
+  {
+    "title": "Sony_BRAVIA_3",
+    "status": 404,
+    "images": []
+  },
+  {
+    "title": "PlayStation_5",
+    "status": 200,
+    "images": [
+      "File:Black_and_white_Playstation_5_base_edition_with_controller.png",
+      "File:Mark_Cerny,_Gamelab_2018_(cropped).jpg",
+      "File:SIE_headquarters_with_event_lighting.jpg",
+      "File:Sony_PlayStation_5_motherboard.png",
+      "File:PlayStation_5_Pro_no_disc_drive.jpg"
+    ]
+  },
+  {
+    "title": "ROG_Ally",
+    "status": 200,
+    "images": [
+      "File:ROG_ALLY_-_11.jpg"
+    ]
+  },
+  {
+    "title": "PlayStation_5_Pro",
+    "status": 200,
+    "images": [
+      "File:Black_and_white_Playstation_5_base_edition_with_controller.png",
+      "File:Mark_Cerny,_Gamelab_2018_(cropped).jpg",
+      "File:SIE_headquarters_with_event_lighting.jpg",
+      "File:Sony_PlayStation_5_motherboard.png",
+      "File:PlayStation_5_Pro_no_disc_drive.jpg"
+    ]
+  },
+  {
+    "title": "Apple_20W_USB-C_Power_Adapter",
+    "status": 404,
+    "images": []
+  },
+  {
+    "title": "Logitech_MX_Master_3S",
+    "status": 404,
+    "images": []
+  },
+  {
+    "title": "Logitech_G502_X",
+    "status": 404,
+    "images": []
+  }
+]

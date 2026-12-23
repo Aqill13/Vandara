@@ -1304,6 +1304,7 @@
     "Explore brands": "Brendləri kəşf edin",
     "Standard": "Standart",
     "Product not found.": "Məhsul tapılmadı.",
+    "Image credits": "Şəkil müəllifləri",
     "Explore gaming": "Oyun məhsullarını kəşf edin",
     "Phone essentials": "Telefon üçün seçimlər",
     "Desk essentials": "İş masası üçün seçimlər",
