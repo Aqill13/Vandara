@@ -2,17 +2,8 @@
 
 module.exports = function registerAnalysis(app, deps) {
   const { products, getGeminiClient, geminiModel, diagnostic, safeReason, providerCategory,
-    rateLimit, aiRequestGuard, express, store } = deps;
+    rateLimit, aiRequestGuard, express } = deps;
   const byId = new Map(products.map(p => [p.id, p]));
-  // The featured product's existing option surcharges live in its detail markup.
-  const featuredOptions = new Map();
-  const featuredHtml = require("node:fs").readFileSync(require("node:path").join(store, "product.html"), "utf8");
-  for (const tag of featuredHtml.match(/<button\b[^>]*\bdata-option="[^"]+"[^>]*>/g) || []) {
-    const value = /\bdata-value="([^"]+)"/.exec(tag)?.[1];
-    const extra = Number(/\bdata-price-add="([^"]+)"/.exec(tag)?.[1] || 0);
-    const group = /\bdata-option="([^"]+)"/.exec(tag)?.[1];
-    if (value && group && Number.isFinite(extra) && extra >= 0) featuredOptions.set(value, { group, extra });
-  }
   const fact = ({ id, name, brand, category, price, specs, blurb, inStock }) =>
     ({ id, name, brand, category, price, specs, blurb, inStock });
   const fields = {
@@ -52,22 +43,11 @@ module.exports = function registerAnalysis(app, deps) {
             if (item.variant !== undefined && (typeof item.variant !== "string" || item.variant.length > 250)) return invalid();
             const variant = item.variant || "";
             const p = byId.get(item.id);
-            let extra = 0;
-            if (p.id === "novix-edge-15-pro" && variant) {
-              const options = variant.split(" / ");
-              const seen = new Set();
-              for (const option of options) {
-                const choice = featuredOptions.get(option);
-                const group = choice?.group || ((p.colors || []).some(c => c.name === option) ? "color" : null);
-                if (!group || seen.has(group)) return invalid();
-                seen.add(group);
-                extra += choice?.extra || 0;
-              }
-            }
+            if (variant && !p.colors?.some(c => c.name === variant)) return invalid();
             const key = JSON.stringify([item.id, variant]);
             const qty = (quantities.get(key)?.qty || 0) + item.qty;
             if (qty > 99) return invalid();
-            quantities.set(key, { ...p, price: p.price + extra, qty });
+            quantities.set(key, { ...p, qty });
           }
           selected = [...quantities.values()];
           total = round(selected.reduce((sum, p) => sum + p.price * p.qty, 0));

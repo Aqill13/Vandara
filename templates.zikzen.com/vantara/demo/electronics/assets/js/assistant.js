@@ -3,7 +3,7 @@
   const i18n = window.VantaraI18n;
   const products = new Map((window.VANTARA_PRODUCTS || []).map(p => [p.id, p]));
   const productPage = /\/product\.html$/i.test(location.pathname);
-  const requestedId = productPage ? (new URLSearchParams(location.search).get("product") || "novix-edge-15-pro") : null;
+  const requestedId = productPage ? (new URLSearchParams(location.search).get("product") || window.VANTARA_PRODUCTS?.[0]?.id) : null;
   const currentProductId = products.has(requestedId) ? requestedId : null;
   const storageKey = "vantara.assistant.history";
   const questions = [

@@ -41,8 +41,8 @@ const match = source.match(/^window\.VANTARA_PRODUCTS\s*=\s*(\[[\s\S]*?^\]);/m);
 if (!match) throw new Error("Product catalog format is unsupported.");
 const products = JSON.parse(match[1]);
 const ids = new Set(products.map(p => p.id));
-const catalog = products.map(({ id, name, brand, categoryName, price, oldPrice, specs, rating, reviews, inStock }) =>
-  ({ id, name, brand, category: categoryName, price, oldPrice, specs, rating, reviews, inStock }));
+const catalog = products.map(({ id, name, brand, categoryName, price, specs, blurb, sourceUrl, inStock }) =>
+  ({ id, name, brand, category: categoryName, price, specs, blurb, sourceUrl, inStock, pricesAreIllustrative: true }));
 
 const app = express();
 app.disable("x-powered-by");

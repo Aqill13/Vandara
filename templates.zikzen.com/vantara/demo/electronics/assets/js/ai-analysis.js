@@ -26,7 +26,7 @@
   root.append(trigger, status, details);
   target.append(root);
   let pending = null, displayedKey = "", lastCart = "";
-  const prefix = "vantara.ai.analysis.v1.";
+  const prefix = "vantara.ai.analysis.catalog-v2.";
   function cartItems() {
     const lines = window.VantaraShop?.getCart() || [];
     const counts = new Map();

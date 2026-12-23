@@ -1,10 +1,20 @@
 (function () {
   "use strict";
-  const id = new URLSearchParams(location.search).get("product");
-  if (!id || id === "novix-edge-15-pro") return;
+  const id = new URLSearchParams(location.search).get("product") || window.VANTARA_PRODUCTS?.[0]?.id;
   const p = (window.VANTARA_PRODUCTS || []).find(item => item.id === id);
   const main = document.querySelector("main");
-  if (!p || !main) return;
+  if (!main) return;
+  if (!p) {
+    const notice = document.createElement("p");
+    notice.className = "container section-sm";
+    notice.textContent = "Product not found.";
+    const link = document.createElement("a");
+    link.href = "shop.html";
+    link.textContent = "Shop now";
+    main.append(notice, link);
+    return;
+  }
+  document.title = p.name + " | Vantara Electronics";
 
   function el(tag, cls, text) {
     const node = document.createElement(tag);
@@ -49,10 +59,6 @@
     url: "product.html?product=" + encodeURIComponent(p.id)
   });
   summary.append(el("p", "product-cat", p.brand), el("h1", "product-name", p.name));
-  const meta = el("div", "summary-meta");
-  meta.append(icon("star-fill"), el("span", "", p.rating + " / 5"));
-  if (p.reviews) meta.append(el("span", "", p.reviews + " reviews"));
-  summary.append(meta);
   const price = el("div", "summary-price");
   const current = el("span", "price", "$" + p.price.toLocaleString("en-US"));
   current.dataset.priceDisplay = "";
@@ -62,6 +68,7 @@
   save.dataset.saveDisplay = "";
   price.append(current, old, save);
   summary.append(price);
+  summary.append(el("p", "text-muted", "Illustrative demo price"));
 
   const highlights = el("ul", "summary-highlights");
   (p.highlight || "").split(" · ").filter(Boolean).forEach(value => {
@@ -88,7 +95,7 @@
     list.setAttribute("aria-label", label);
     return list;
   }
-  if (p.colors && p.colors.length) {
+  if (p.colors && p.colors.length && p.colors[0].name !== "Standard") {
     const block = group("color", "Color", p.colors[0].name);
     const colors = radioGroup("Color", "swatch-list");
     p.colors.forEach((color, index) => {
@@ -175,6 +182,13 @@
     list.append(line);
   });
   specs.append(list);
+  if (p.sourceUrl) {
+    const source = el("a", "link-arrow", "Manufacturer specifications");
+    source.href = p.sourceUrl;
+    source.target = "_blank";
+    source.rel = "noopener noreferrer";
+    specs.append(source);
+  }
   container.append(specs);
   section.append(container);
   main.replaceChildren(section);

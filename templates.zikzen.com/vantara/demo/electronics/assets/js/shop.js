@@ -54,7 +54,7 @@
   // Without data-store the keys are "vantara.cart", "vantara.wishlist"...
   var STORE = String($("body").attr("data-store") || "").replace(/[^\w-]/g, "");
   var PREFIX = STORE ? "vantara." + STORE + "." : "vantara.";
-  var KEYS = { cart: PREFIX + "cart", wishlist: PREFIX + "wishlist", compare: PREFIX + "compare", recent: PREFIX + "recent" };
+  var KEYS = { cart: PREFIX + "catalog-v2.cart", wishlist: PREFIX + "catalog-v2.wishlist", compare: PREFIX + "catalog-v2.compare", recent: PREFIX + "catalog-v2.recent" };
   var COMPARE_MAX = 4;
   var ORDER_KEY = PREFIX + "lastOrder";
   var COUPON_KEY = PREFIX + "coupon";
@@ -488,8 +488,7 @@
     $quickView.find("[data-qv-image]").attr({ src: image, alt: product.name });
     $quickView.find("[data-qv-name]").text(product.name);
     $quickView.find("[data-qv-category]").text(product.categoryName);
-    $quickView.find("[data-qv-rating]").html('<div class="rating">' + starsHtml(product.rating) +
-      ' <span class="rating-count">(' + product.reviews + " reviews)</span></div>");
+    $quickView.find("[data-qv-rating]").empty();
     $quickView.find("[data-qv-price]").html('<span class="price">' + money(product.price) + "</span>" +
       (product.oldPrice ? ' <del><span class="visually-hidden">Was </span>' + money(product.oldPrice) + "</del>" : ""));
     $quickView.find("[data-qv-blurb]").text(product.blurb);
@@ -650,6 +649,89 @@
    * Any other checkbox group in the form (for example name="brand")
    * filters by the item's attribute of the same name (data-brand).
    * -------------------------------------------------------------- */
+  // Populate catalog-dependent UI before initializing the existing filters.
+  var brands = [...new Set(CATALOG.map(function (p) { return p.brand; }))].sort();
+  $(".brand-list").each(function () {
+    var $list = $(this).empty();
+    brands.forEach(function (brand) {
+      $("<li>").append($("<a>", { class: "brand-logo brand-logo-text",
+        href: "shop.html?brand=" + brand.toLowerCase(), text: brand })).appendTo($list);
+    });
+  });
+  var $brandList = $("#filterForm [data-catalog-brands]");
+  if ($brandList.length) {
+    $brandList.empty();
+    brands.forEach(function (brand) {
+      var value = brand.toLowerCase();
+      var id = "f-brand-" + value;
+      var count = CATALOG.filter(function (p) { return p.brand === brand; }).length;
+      var $li = $("<li>");
+      $("<input>", { type: "checkbox", class: "form-check-input", id: id, name: "brand", value: value }).appendTo($li);
+      $("<label>", { class: "form-check-label", for: id, text: brand }).appendTo($li);
+      $("<span>", { class: "filter-count", text: count }).appendTo($li);
+      $brandList.append($li);
+    });
+  }
+  $("#filterForm input[name='rating'], #filterForm input[name='color'], #filterForm input[name='material'], #filterForm input[name='offer']")
+    .closest(".filter-group").remove();
+  $("[data-shop-sort] option[value='rating']").remove();
+  var $catalogGrid = $("#shopGrid");
+  if ($catalogGrid.length) {
+    $catalogGrid.empty();
+    CATALOG.forEach(function (p, index) {
+      var $item = $("<div>", { class: "col", "data-shop-item": "", "data-category": p.category,
+        "data-brand": p.brand.toLowerCase(), "data-price": p.price, "data-rating": 0, "data-stock": p.inStock ? 1 : 0,
+        "data-added": index, "data-popularity": 0, "data-search": [p.name, p.brand, p.categoryName, p.highlight, p.blurb].join(" ") });
+      $item.append(cardHtml(p));
+      $catalogGrid.append($item);
+    });
+  }
+  $(".product-card[data-product-id], .deal-card[data-product-id]").each(function () {
+    var p = findProduct($(this).attr("data-product-id"));
+    if (p && !$(this).closest("#shopGrid").length) $(this).replaceWith(cardHtml(p));
+  });
+  $("[data-featured-catalog]").each(function () {
+    var p = findProduct($(this).attr("data-featured-catalog"));
+    if (p) $(this).replaceWith(cardHtml(p));
+  });
+  $("[data-catalog-bundle]").each(function () {
+    var $bundle = $(this);
+    var list = String($bundle.attr("data-catalog-bundle")).split(",").map(function (category) {
+      return CATALOG.find(function (p) { return p.category === category && p.inStock; });
+    }).filter(Boolean);
+    $("<h3>", { text: $bundle.attr("data-bundle-title") }).appendTo($bundle);
+    var $items = $("<ul>", { class: "bundle-list" }).appendTo($bundle);
+    list.forEach(function (p) {
+      $("<li>").append($("<a>", { href: detailUrl(p), text: p.name })).appendTo($items);
+    });
+    var total = list.reduce(function (sum, p) { return sum + p.price; }, 0);
+    $("<p>", { class: "product-price", text: money(total) }).appendTo($bundle);
+    $("<button>", { type: "button", class: "btn btn-primary w-100", text: "Add collection to cart" })
+      .prop("disabled", !list.length).on("click", function () {
+        list.forEach(function (p) { window.VantaraCart.addProduct(p.id); });
+        openMiniCart();
+      }).appendTo($bundle);
+  });
+  var $brandPage = $("#catalogBrands");
+  brands.forEach(function (brand) {
+    if (!$brandPage.length) return;
+    var list = CATALOG.filter(function (p) { return p.brand === brand; });
+    var $col = $("<div>", { class: "col-md-6 col-xl-3" });
+    var $card = $("<article>", { class: "brand-card" }).appendTo($col);
+    $("<h2>", { class: "h4", text: brand }).appendTo($card);
+    var $thumbs = $("<ul>", { class: "brand-thumbs" }).appendTo($card);
+    list.slice(0, 3).forEach(function (p) {
+      var $a = $("<a>", { href: detailUrl(p), "aria-label": p.name });
+      $("<img>", { src: p.image, alt: "", width: 800, height: 800 }).appendTo($a);
+      $("<li>").append($a).appendTo($thumbs);
+    });
+    $("<a>", { class: "link-arrow", href: "shop.html?brand=" + encodeURIComponent(brand.toLowerCase()), text: "Shop " + brand }).appendTo($card);
+    $brandPage.append($col);
+  });
+  if (document.querySelector("main") && (CATALOG.length && document.querySelector("#shopGrid, .product-card, #productSummary, #cartPage, #catalogBrands"))) {
+    $("<p>", { class: "catalog-demo-note container text-muted", text: "Prices and availability are illustrative demo data." })
+      .prependTo("main");
+  }
   var $grid = $("#shopGrid");
   if ($grid.length) {
     var $form = $("#filterForm");
@@ -1483,7 +1565,7 @@
       '<div class="product-body">' +
         '<p class="product-cat">' + escapeHtml(p.brand || p.categoryName) + "</p>" +
         '<h3 class="product-title"><a href="' + escapeHtml(detailUrl(p)) + '">' + name + "</a></h3>" +
-        '<div class="rating rating-sm">' + starsHtml(p.rating) + ' <span class="rating-count">(' + p.reviews + ")</span></div>" +
+        '<small class="text-muted">Illustrative demo price</small>' +
         '<div class="product-price"><span class="price">' + money(p.price) + "</span>" +
           (p.oldPrice ? ' <del><span class="visually-hidden">Was </span>' + money(p.oldPrice) + "</del>" : "") + "</div>" +
         // One variant only (a single size): no swatch row
@@ -1561,7 +1643,6 @@
 
     var has = function (key) { return products.some(function (p) { return p[key]; }); };
     var rows = [
-      ["Rating", function (p) { return '<div class="rating">' + starsHtml(p.rating) + ' <span class="rating-count">' + p.rating + " (" + p.reviews + ")</span></div>"; }, function (p) { return p.rating; }],
       ["Category", function (p) { return escapeHtml(p.categoryName); }, function (p) { return p.categoryName; }]
     ];
     if (has("brand")) rows.push(["Brand", function (p) { return escapeHtml(p.brand || ""); }, function (p) { return p.brand; }]);
@@ -1700,7 +1781,7 @@
 
   function scoreProduct(p, answers) {
     var has = function (list, value) { return Array.isArray(list) && list.indexOf(value) !== -1; };
-    var score = p.rating / 10;
+    var score = 0;
     var why = [];
     if (has(p.skin, answers.skin.value)) { score += 3; why.push("Suits " + answers.skin.label.toLowerCase() + " skin"); }
     if (has(p.concern, answers.concern.value)) { score += 4; why.push("Targets " + answers.concern.label.toLowerCase()); }

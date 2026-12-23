@@ -1292,6 +1292,25 @@
     "The assistant is not configured correctly.": "Köməkçinin sazlanmasında problem var.",
     "The assistant is temporarily unavailable.": "Köməkçi müvəqqəti olaraq əlçatan deyil."
   });
+  (window.VANTARA_PRODUCTS || []).forEach(function (p) {
+    if (p.blurb && p.blurbAz) dictionaries.az[p.blurb] = p.blurbAz;
+  });
+  Object.assign(dictionaries.az, {
+    "Illustrative demo price": "Nümunə qiymət",
+    "Prices and availability are illustrative demo data.": "Qiymətlər və mövcudluq nümunə məlumatlarıdır.",
+    "Manufacturer specifications": "İstehsalçının texniki məlumatları",
+    "Explore electronics": "Elektronikanı kəşf edin",
+    "Discover smartphones, laptops, audio and more.": "Telefonları, noutbukları, audio cihazları və daha çoxunu kəşf edin.",
+    "Explore brands": "Brendləri kəşf edin",
+    "Standard": "Standart",
+    "Product not found.": "Məhsul tapılmadı.",
+    "Explore gaming": "Oyun məhsullarını kəşf edin",
+    "Phone essentials": "Telefon üçün seçimlər",
+    "Desk essentials": "İş masası üçün seçimlər",
+    "Gaming essentials": "Oyun üçün seçimlər",
+    "Add collection to cart": "Seçimi səbətə əlavə et",
+    "Explore collections of products priced individually.": "Qiymətləri ayrı göstərilən məhsul seçimlərinə baxın."
+  });
   Object.keys(dictionaries.az).forEach(function (key) { dictionaries.en[key] = key; });
   var storageKey = "vantara.language";
   var language = "az";
