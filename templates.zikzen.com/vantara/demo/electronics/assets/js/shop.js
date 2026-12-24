@@ -663,8 +663,10 @@
   $(".brand-list").each(function () {
     var $list = $(this).empty();
     brands.forEach(function (brand) {
-      $("<li>").append($("<a>", { class: "brand-logo brand-logo-text",
-        href: "shop.html?brand=" + brand.toLowerCase(), text: brand })).appendTo($list);
+      var $logo = $("<a>", { class: "brand-logo", href: "shop.html?brand=" + brand.toLowerCase() });
+      $("<img>", { src: "assets/images/brands/" + brand.toLowerCase() + ".svg",
+        alt: brand, loading: "lazy" }).attr({ width: 80, height: 32 }).appendTo($logo);
+      $("<li>").append($logo).appendTo($list);
     });
   });
   var $brandList = $("#filterForm [data-catalog-brands]");
