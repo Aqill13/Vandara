@@ -2598,10 +2598,10 @@ html {
    19. Brands
    ================================================================== */
 .brands-box {
-  display: flex;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
   align-items: center;
-  gap: 1.25rem 2rem;
+  gap: 1.25rem clamp(.75rem, 1.5vw, 2rem);
   padding: 1.5rem 2rem;
   border: 1px solid var(--border);
   border-radius: var(--radius-xl);
@@ -2610,20 +2610,31 @@ html {
 .brands-title {
   margin: 0;
   font-size: 1.125rem;
+  white-space: nowrap;
+}
+
+.brands-box > .link-arrow {
+  justify-self: end;
+  white-space: nowrap;
 }
 
 .brand-list {
   display: grid;
-  flex: 1;
-  grid-template-columns: repeat(8, minmax(0, 1fr));
+  min-width: 0;
+  grid-template-columns: repeat(10, minmax(0, 1fr));
   gap: .5rem;
   margin: 0;
   padding: 0;
   list-style: none;
 }
 
+.brand-list > li {
+  min-width: 0;
+}
+
 .brand-logo {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   place-items: center;
   height: 3.5rem;
   padding: .5rem;
@@ -2633,9 +2644,11 @@ html {
 
 .brand-logo img {
   display: block;
+  min-width: 0;
   width: 100%;
-  max-width: 8rem;
-  height: auto;
+  max-width: 5rem;
+  height: 2rem;
+  object-fit: contain;
   opacity: .7;
   transition: opacity var(--duration) var(--ease);
 }
@@ -2644,7 +2657,13 @@ html {
   background-color: var(--surface-soft);
 }
 
-.brand-logo:hover img {
+.brand-logo:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: -2px;
+}
+
+.brand-logo:hover img,
+.brand-logo:focus-visible img {
   opacity: 1;
 }
 
@@ -8856,10 +8875,6 @@ a.stat-card:hover {
     grid-template-rows: none;
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
-
-  .brand-list {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-  }
 }
 
 @media (max-width: 991.98px) {
@@ -8867,6 +8882,23 @@ a.stat-card:hover {
     --header-height: 64px;
     --sticky-top: 0px;
     --mobile-bar-height: 4rem;
+  }
+
+  .brands-box {
+    grid-template-columns: minmax(0, 1fr) auto;
+    row-gap: .5rem;
+  }
+
+  .brand-list {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    grid-template-columns: none;
+    grid-auto-flow: column;
+    grid-auto-columns: 5.5rem;
+    gap: .75rem;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scrollbar-width: thin;
   }
 
   .shop-header-inner {
@@ -9192,6 +9224,21 @@ a.stat-card:hover {
 
   .footer-news-text > .bi {
     display: none;
+  }
+}
+
+@media (max-width: 374.98px) {
+  .brands-box {
+    column-gap: .5rem;
+    padding-inline: 1rem;
+  }
+
+  .brands-title {
+    font-size: 1rem;
+  }
+
+  .brands-box > .link-arrow {
+    font-size: .8125rem;
   }
 }
 
